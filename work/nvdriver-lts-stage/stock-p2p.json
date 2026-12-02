@@ -1,0 +1,1 @@
+{"passed":false,"rc":704,"device_count":2,"bytes_per_gpu":524288,"rounds":8,"total_mismatches":0,"total_ff_timeouts":0,"per_gpu_mismatches":[0,0],"per_gpu_ff_timeouts":[0,0],"per_gpu_digests":["0x0000000000000000","0x0000000000000000"]}

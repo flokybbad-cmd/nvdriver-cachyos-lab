@@ -1,0 +1,18 @@
+Dec 02 15:20:28 cachyos-x8664 kernel: nvidia_rs_modeset_bridge: op(CTRL hClient=0xc1d00000 hObj=0x10001 cmd=0x800201 sz=16) -> status=0x0
+Dec 02 15:20:28 cachyos-x8664 kernel: nvidia_rs_modeset_bridge: op(CTRL hClient=0xc1d00000 hObj=0x10001 cmd=0x800201 sz=16) -> status=0x0
+Dec 02 15:20:28 cachyos-x8664 kernel: nvidia_rs 0000:04:00.0: [drm] Cannot find any crtc or sizes
+Dec 02 15:20:30 cachyos-x8664 kernel: nvidia_rs 0000:09:00.0: ga10x: GSP-RM up: ms after booter-load, result 6ab 0 0 0
+Dec 02 15:20:30 cachyos-x8664 kernel: nvidia_rs_modeset_bridge: op(CTRL hClient=0xc1d00000 hObj=0x20001 cmd=0x800201 sz=16) -> status=0x56
+Dec 02 15:20:30 cachyos-x8664 kernel: nvidia_rs 0000:09:00.0: vgaarb: deactivate vga console
+Dec 02 15:20:30 cachyos-x8664 kernel: nvidia_rs 0000:09:00.0: [drm] Cannot find any crtc or sizes
+Dec 02 15:20:26 cachyos-x8664 systemd[1]: Starting Test nvdriver with NVIDIA display companions on the RTX 3070...
+Dec 02 15:20:26 cachyos-x8664 start[658]: nvidia_rs.ko: OK
+Dec 02 15:20:26 cachyos-x8664 start[658]: nvidia_rs_modeset_bridge.ko: OK
+Dec 02 15:20:26 cachyos-x8664 start[658]: nvidia_rs_uvm_bridge.ko: OK
+Dec 02 15:20:26 cachyos-x8664 start[658]: kms-probe: OK
+Dec 02 15:20:26 cachyos-x8664 start[658]: gl-probe: OK
+Dec 02 15:20:26 cachyos-x8664 start[658]: start: OK
+Dec 02 15:20:31 cachyos-x8664 start[652]: RTX 3070: нет готового DRM-выхода с режимами и render node.
+Dec 02 15:20:31 cachyos-x8664 systemd[1]: nvdriver-graphics.service: Main process exited, code=exited, status=1/FAILURE
+Dec 02 15:20:31 cachyos-x8664 systemd[1]: nvdriver-graphics.service: Failed with result 'exit-code'.
+Dec 02 15:20:31 cachyos-x8664 systemd[1]: Failed to start Test nvdriver with NVIDIA display companions on the RTX 3070.

@@ -1,0 +1,11 @@
+card2-DP-1 disconnected modes=0
+card2-DP-2 disconnected modes=0
+card2-HDMI-A-1 connected modes=21
+card2-HDMI-A-2 disconnected modes=0
+atomic KMS: connectors=4 CRTCs=4 planes=12
+GBM=nvidia EGL=NVIDIA GL_RENDERER=NVIDIA GeForce RTX 3070/PCIe/SSE2
+OpenGL readback PASS
+RTX 3070: KMS enumeration=0, EGL/GBM/OpenGL=0
+2 1000 puregothory seat0 950 user    tty2 no -
+3 1000 puregothory -     957 manager -    no -
+1035 /usr/bin/kwin_wayland --wayland-fd 7 --socket wayland-1 --xwayland-fd 8 --xwayland-fd 9 --xwayland-display :0 --xwayland-initfd 11 --xwayland-init-display :1 --xwayland-xauthority /run/user/1000/xauth_SkUFhP --xwayland

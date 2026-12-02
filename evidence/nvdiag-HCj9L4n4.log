@@ -1,0 +1,1978 @@
+Ядро: 6.18.65-1-cachyos-lts
+GPU 0000:04:00.0: nvidia_rs
+GPU 0000:09:00.0: nvidia_rs
+25087e5ca5f18bc275d9a38e71ab1507f657474c41fae038ead449fd5011d45e  /usr/local/lib/nvdriver-lts-graphics/nvidia_rs.ko
+Dec 02 15:31:44 cachyos-x8664 systemd[1]: Starting Test nvdriver with NVIDIA display companions on the RTX 3070...
+Dec 02 15:31:44 cachyos-x8664 start[639]: nvidia_rs.ko: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: nvidia_rs_modeset_bridge.ko: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: nvidia_rs_uvm_bridge.ko: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: kms-probe: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: gl-probe: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: vulkan-probe: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: vert.spv: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: frag.spv: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: rmapi-trace.so: OK
+Dec 02 15:31:44 cachyos-x8664 start[639]: start: OK
+Dec 02 15:31:44 cachyos-x8664 start[636]: Проверка Vulkan на RTX до передачи консоли DRM
+Dec 02 15:31:44 cachyos-x8664 start[636]: Журнал Vulkan: /var/log/nvdriver-vulkan-Y3uPShJ4.log
+Dec 02 15:31:49 cachyos-x8664 start[714]: RM fd=3 escape=0x2a cmd=0x216 status=0 rc=0 errno=0
+Dec 02 15:31:49 cachyos-x8664 start[714]: RM params cmd=0x216 gpu0=0x900 gpu1=0xffffffff
+Dec 02 15:31:49 cachyos-x8664 start[714]: RM fd=3 escape=0x29 size=16 rc=0 errno=0
+Dec 02 15:31:49 cachyos-x8664 start[714]: vkCreateInstance(&instance_info, NULL, &instance): VkResult -9
+Dec 02 15:31:49 cachyos-x8664 start[636]: Vulkan exit=1
+Dec 02 15:31:49 cachyos-x8664 start[636]: Инициализация NVKMS и DRM
+Dec 02 15:31:49 cachyos-x8664 start[636]: RTX 3070: нет готового DRM-выхода с режимами и render node.
+Dec 02 15:31:49 cachyos-x8664 systemd[1]: nvdriver-graphics.service: Main process exited, code=exited, status=1/FAILURE
+Dec 02 15:31:49 cachyos-x8664 systemd[1]: nvdriver-graphics.service: Failed with result 'exit-code'.
+Dec 02 15:31:49 cachyos-x8664 systemd[1]: Failed to start Test nvdriver with NVIDIA display companions on the RTX 3070.
+Dec 02 15:31:49 cachyos-x8664 systemd[1]: nvdriver-graphics.service: Consumed 369ms CPU time over 4.667s wall clock time, 327.8M memory peak.
+
+=== DRM/KMS, EGL/GBM, OpenGL и KDE (nvdriver) ===
+atomic KMS: connectors=0 CRTCs=0 planes=0
+d != EGL_NO_DISPLAY && eglInitialize(d, NULL, NULL) failed (EGL 0x3001)
+RTX 3070: KMS enumeration=1, EGL/GBM/OpenGL=1
+1 1000 puregothory seat0 708 user    tty1 no -
+2 1000 puregothory -     790 manager -    no -
+kwin_wayland не запущен
+
+=== CUDA и P2P (nvdriver) ===
+Log: /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/compute-nvdriver-DNIwbvaA.log
+○ nvdriver-lts.service - Load nvdriver for the dedicated CachyOS LTS entry
+     Loaded: loaded (/etc/systemd/system/nvdriver-lts.service; enabled; preset: disabled)
+     Active: inactive (dead)
+  Condition: start condition unmet at Wed 2026-12-02 15:31:44 EST; 17s ago
+             └─ ConditionKernelCommandLine=nvdriver_lts_test=1 was not met
+
+Dec 02 15:31:44 cachyos-x8664 systemd[1]: Load nvdriver for the dedicated CachyOS LTS entry skipped, unmet condition check ConditionKernelCommandLine=nvdriver_lts_test=1
+04:00.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 SXM2 16GB] [10de:1db1] (rev a1)
+	Subsystem: NVIDIA Corporation Device [10de:1212]
+	Kernel driver in use: nvidia_rs
+	Kernel modules: nouveau, nvidia_drm, nvidia
+09:00.0 VGA compatible controller [0300]: NVIDIA Corporation GA104 [GeForce RTX 3070 Lite Hash Rate] [10de:2488] (rev a1)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:404e]
+	Kernel driver in use: nvidia_rs
+	Kernel modules: nouveau, nvidia_drm, nvidia
+Mode: real
+Staging directory: /tmp/rmapi-ns-9cn6frmb
+
+ 1. [planned] namespace: unshare(CLONE_NEWNS); abort unless /proc/self/ns/mnt differs from its value before the call and from the parent process's
+ 2. [planned] mount: make every mount private so nothing propagates to the host
+      mount(source=None, target=/, fstype=None, flags=rec|private, data=None)
+ 3. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/dev
+ 4. [planned] mount: fresh tmpfs for the namespace's /dev; nodev: a device node created in it cannot be opened
+      mount(source=tmpfs, target=/tmp/rmapi-ns-9cn6frmb/dev, fstype=tmpfs, flags=nosuid|nodev|noexec, data=mode=0755,size=1024k)
+ 5. [planned] write_file: empty mount point for /dev/null
+      /tmp/rmapi-ns-9cn6frmb/dev/null mode 0644 content ''
+ 6. [planned] mount: bind /dev/null (generic node; char 1:3 mode 0666 owner 0:0) as /dev/null
+      mount(source=/dev/null, target=/tmp/rmapi-ns-9cn6frmb/dev/null, fstype=None, flags=bind, data=None)
+ 7. [planned] write_file: empty mount point for /dev/zero
+      /tmp/rmapi-ns-9cn6frmb/dev/zero mode 0644 content ''
+ 8. [planned] mount: bind /dev/zero (generic node; char 1:5 mode 0666 owner 0:0) as /dev/zero
+      mount(source=/dev/zero, target=/tmp/rmapi-ns-9cn6frmb/dev/zero, fstype=None, flags=bind, data=None)
+ 9. [planned] write_file: empty mount point for /dev/full
+      /tmp/rmapi-ns-9cn6frmb/dev/full mode 0644 content ''
+10. [planned] mount: bind /dev/full (generic node; char 1:7 mode 0666 owner 0:0) as /dev/full
+      mount(source=/dev/full, target=/tmp/rmapi-ns-9cn6frmb/dev/full, fstype=None, flags=bind, data=None)
+11. [planned] write_file: empty mount point for /dev/random
+      /tmp/rmapi-ns-9cn6frmb/dev/random mode 0644 content ''
+12. [planned] mount: bind /dev/random (generic node; char 1:8 mode 0666 owner 0:0) as /dev/random
+      mount(source=/dev/random, target=/tmp/rmapi-ns-9cn6frmb/dev/random, fstype=None, flags=bind, data=None)
+13. [planned] write_file: empty mount point for /dev/urandom
+      /tmp/rmapi-ns-9cn6frmb/dev/urandom mode 0644 content ''
+14. [planned] mount: bind /dev/urandom (generic node; char 1:9 mode 0666 owner 0:0) as /dev/urandom
+      mount(source=/dev/urandom, target=/tmp/rmapi-ns-9cn6frmb/dev/urandom, fstype=None, flags=bind, data=None)
+15. [planned] write_file: empty mount point for /dev/tty
+      /tmp/rmapi-ns-9cn6frmb/dev/tty mode 0644 content ''
+16. [planned] mount: bind /dev/tty (generic node; char 5:0 mode 0666 owner 0:5) as /dev/tty
+      mount(source=/dev/tty, target=/tmp/rmapi-ns-9cn6frmb/dev/tty, fstype=None, flags=bind, data=None)
+17. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/fd -> /proc/self/fd
+18. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/stdin -> /proc/self/fd/0
+19. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/stdout -> /proc/self/fd/1
+20. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/stderr -> /proc/self/fd/2
+21. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/ptmx -> pts/ptmx
+22. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/dev/pts
+23. [planned] mount: host pseudo-terminals
+      mount(source=/dev/pts, target=/tmp/rmapi-ns-9cn6frmb/dev/pts, fstype=None, flags=bind, data=None)
+24. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/dev/shm
+25. [planned] mount: private, writable /dev/shm
+      mount(source=tmpfs, target=/tmp/rmapi-ns-9cn6frmb/dev/shm, fstype=tmpfs, flags=nosuid|nodev, data=mode=1777)
+26. [planned] write_file: empty mount point for /dev/nvidiactl
+      /tmp/rmapi-ns-9cn6frmb/dev/nvidiactl mode 0644 content ''
+27. [planned] mount: bind /dev/nvidia-rs-rmapi-ctl (Rust control node; char 10:261 mode 0666 owner 0:0) as /dev/nvidiactl
+      mount(source=/dev/nvidia-rs-rmapi-ctl, target=/tmp/rmapi-ns-9cn6frmb/dev/nvidiactl, fstype=None, flags=bind, data=None)
+28. [planned] write_file: empty mount point for /dev/nvidia0
+      /tmp/rmapi-ns-9cn6frmb/dev/nvidia0 mode 0644 content ''
+29. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu0 (Rust GPU node; char 10:264 mode 0666 owner 0:0) as /dev/nvidia0
+      mount(source=/dev/nvidia-rs-rmapi-gpu0, target=/tmp/rmapi-ns-9cn6frmb/dev/nvidia0, fstype=None, flags=bind, data=None)
+30. [planned] write_file: empty mount point for /dev/nvidia1
+      /tmp/rmapi-ns-9cn6frmb/dev/nvidia1 mode 0644 content ''
+31. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu1 (Rust GPU node; char 10:266 mode 0666 owner 0:0) as /dev/nvidia1
+      mount(source=/dev/nvidia-rs-rmapi-gpu1, target=/tmp/rmapi-ns-9cn6frmb/dev/nvidia1, fstype=None, flags=bind, data=None)
+32. [planned] write_file: empty mount point for /dev/nvidia-uvm
+      /tmp/rmapi-ns-9cn6frmb/dev/nvidia-uvm mode 0644 content ''
+33. [planned] mount: bind /dev/nvidia-rs-uvm (Rust UVM node; char 10:262 mode 0666 owner 0:0) as /dev/nvidia-uvm
+      mount(source=/dev/nvidia-rs-uvm, target=/tmp/rmapi-ns-9cn6frmb/dev/nvidia-uvm, fstype=None, flags=bind, data=None)
+34. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/dev/char
+35. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/char/195:255 -> ../nvidiactl
+36. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/char/195:0 -> ../nvidia0
+37. [planned] symlink: /tmp/rmapi-ns-9cn6frmb/dev/char/195:1 -> ../nvidia1
+38. [planned] mount: make the staged /dev read-only: mknod, remove and chmod fail in it
+      mount(source=None, target=/tmp/rmapi-ns-9cn6frmb/dev, fstype=None, flags=remount|bind|rdonly|nosuid|nodev|noexec, data=None)
+39. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/proc-driver-nvidia
+40. [planned] write_file: params with ModifyDeviceFiles: 0 (key list copied from the host)
+      /tmp/rmapi-ns-9cn6frmb/proc-driver-nvidia/params mode 0444 content 4 lines
+41. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/proc-driver-nvidia/gpus
+42. [planned] mkdir: create empty directory /tmp/rmapi-ns-9cn6frmb/proc-driver-nvidia/gpus/0000:04:00.0 for GPU 0: numa_status stays absent (ENOENT, as under the original); no information file
+43. [planned] mkdir: create empty directory /tmp/rmapi-ns-9cn6frmb/proc-driver-nvidia/gpus/0000:09:00.0 for GPU 1: numa_status stays absent (ENOENT, as under the original); no information file
+44. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/sys-module
+45. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/sys-module/.host
+46. [planned] mount: keep the host's /sys/module reachable below the cover
+      mount(source=/sys/module, target=/tmp/rmapi-ns-9cn6frmb/sys-module/.host, fstype=None, flags=bind, data=None)
+47. [planned] symlink_farm: 211 symlinks /tmp/rmapi-ns-9cn6frmb/sys-module/<entry> -> .host/<entry>
+48. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/sys-module/nvidia
+49. [planned] write_file: initstate for the absent module nvidia
+      /tmp/rmapi-ns-9cn6frmb/sys-module/nvidia/initstate mode 0444 content 'live\n'
+50. [planned] mkdir: create directory /tmp/rmapi-ns-9cn6frmb/sys-module/nvidia_uvm
+51. [planned] write_file: initstate for the absent module nvidia_uvm
+      /tmp/rmapi-ns-9cn6frmb/sys-module/nvidia_uvm/initstate mode 0444 content 'live\n'
+52. [planned] write_file: non-executable file to mask nvidia-modprobe
+      /tmp/rmapi-ns-9cn6frmb/nvidia-modprobe-mask mode 0644 content ''
+53. [planned] mount: cover /proc/driver/nvidia (hides the original's files, including capabilities/)
+      mount(source=/tmp/rmapi-ns-9cn6frmb/proc-driver-nvidia, target=/proc/driver/nvidia, fstype=None, flags=bind, data=None)
+54. [planned] mount: cover /sys/module with the staged directory (host entries appear as symlinks into /sys/module/.host; entries created later on the host do not appear)
+      mount(source=/tmp/rmapi-ns-9cn6frmb/sys-module, target=/sys/module, fstype=None, flags=bind|rec, data=None)
+55. [planned] mount: mask /usr/bin/nvidia-modprobe so the libraries cannot run it (it would load modules and create nodes of the original driver)
+      mount(source=/tmp/rmapi-ns-9cn6frmb/nvidia-modprobe-mask, target=/usr/bin/nvidia-modprobe, fstype=None, flags=bind, data=None)
+56. [planned] mount: replace /dev; the host's /dev is no longer reachable by path
+      mount(source=/tmp/rmapi-ns-9cn6frmb/dev, target=/dev, fstype=None, flags=move, data=None)
+57. [planned] verify_dev: stat every entry of /dev and /dev/char (no open): abort if any has a major of the original driver, or if /dev/nvidiactl is not the Rust control node
+58. [planned] environment: environment is inherited unchanged; the launcher sets no variable
+59. [planned] exec: execvp env LD_PRELOAD=/home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/../work/nvdriver-offscreen/rmapi-trace.so python3 /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-compute.py nvdriver
+CUDA library: /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/work/nvdriver-offscreen/libcuda.so.580.196.07-p2p
+RM fd=8 escape=0xd6 size=8 rc=0 errno=0
+RM fd=8 escape=0xc8 size=2304 rc=0 errno=0
+RM fd=8 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x101 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0xd6 size=8 rc=0 errno=0
+RM fd=8 escape=0xc8 size=2304 rc=0 errno=0
+RM fd=8 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd04 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd04 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xcb33 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x1f0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x214 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa04 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x400 gpu1=0xffffffff
+RM fd=8 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x900 gpu1=0xffffffff
+RM fd=8 escape=0x2a cmd=0xcb330101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x288 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=12 escape=0xc9 size=4 rc=0 errno=0
+RM fd=12 escape=0xd7 size=560 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0x5c000002 flags=0 size=0 start=0 limit=0 mode=2
+RM fd=8 escape=0x2a cmd=0x801402 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0xc9 size=4 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x2081 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080014a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20810108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0x5c000003 size=16 first=0x140,0,0xa1,0
+RM fd=8 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0x5c000003 count=3 0=0x3 0x2=0 0xb=0x5
+RM fd=8 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0x5c000003 count=6 0xf=0x4 0x10=0 0x2c=0 0x2d=0x222000 0x3=0x4454103 0x6=0x57a3903
+RM fd=8 escape=0x2a cmd=0x20801803 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080182a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080012f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x27b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801201 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801227 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20802a0a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800195 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080121b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20803801 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x801307 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc361 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x90e6 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x90e60101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20803601 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800111 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0x5c000003 size=132 first=0,0x6c736554,0x31562061,0x532d3030
+RM fd=8 escape=0x2a cmd=0x2080014a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800131 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20808159 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=14 escape=0xc9 size=4 rc=0 errno=0
+RM fd=14 escape=0xd7 size=560 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0x5c000009 flags=0 size=0 start=0 limit=0 mode=2
+RM fd=8 escape=0x2a cmd=0x801402 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=15 escape=0xc9 size=4 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x2081 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080014a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20810108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0x5c00000a size=16 first=0x170,0x4,0xa1,0x1
+RM fd=8 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0x5c00000a count=3 0=0x3 0x2=0 0xb=0
+RM fd=8 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0x5c00000a count=6 0xf=0x9 0x10=0 0x2c=0 0x2d=0x303000 0x3=0x454d04 0x6=0
+RM fd=8 escape=0x2a cmd=0x20801803 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080182a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080012f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x27b status=0 rc=0 errno=0
+RM fd=16 escape=0xc9 size=4 rc=0 errno=0
+RM fd=16 escape=0xce size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801201 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080122b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801227 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20802a0a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080121b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20803801 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x801307 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801303 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc461 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xde status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20803601 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800111 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0x5c00000a size=132 first=0,0x4449564e,0x47204149,0x726f4665
+RM fd=8 escape=0x2a cmd=0x2080014a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800131 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20808159 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x136 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080220c status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20802210 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080220c status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20802210 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x13a status=0 rc=0 errno=0
+RM matrix gpuA=0x400 gpuB=0x400 caps=0x67 a2bReadCE=0 a2bWriteCE=0 b2aReadCE=0 b2aWriteCE=0
+RM matrix gpuA=0x400 gpuB=0x900 caps=0x47 a2bReadCE=0 a2bWriteCE=0 b2aReadCE=0 b2aWriteCE=0
+RM matrix gpuA=0x900 gpuB=0x400 caps=0x47 a2bReadCE=0 a2bWriteCE=0 b2aReadCE=0 b2aWriteCE=0
+RM matrix gpuA=0x900 gpuB=0x900 caps=0x67 a2bReadCE=0 a2bWriteCE=0 b2aReadCE=0 b2aWriteCE=0
+RM fd=8 escape=0x2a cmd=0x20808162 status=0 rc=0 errno=0
+RM reply cmd=0x20808162 object=0x5c000003 byte=0
+RM params cmd=0x20808162 value=0
+RM fd=8 escape=0x2a cmd=0x20808162 status=0 rc=0 errno=0
+RM reply cmd=0x20808162 object=0x5c00000a byte=0x1
+RM params cmd=0x20808162 value=0x1
+RM fd=8 escape=0x2a cmd=0x2080182a status=0x56 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080182b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20803002 status=0 rc=0 errno=0
+RM reply cmd=0x20803002 object=0x5c000003 size=13344 first=0x3f,0,0x1,0
+RM fd=8 escape=0x2a cmd=0x2080182b status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20803002 status=0 rc=0 errno=0
+RM reply cmd=0x20803002 object=0x5c00000a size=13344 first=0,0,0,0
+UVM request=0x25 status=0
+UVM request=0x25 status=0
+RM fd=8 escape=0x2b class=0x50a0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x50a0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x503c status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x503c0102 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0x5c00000a size=132 first=0,0x4449564e,0x47204149,0x726f4665
+RM fd=8 escape=0x2a cmd=0x20803601 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080200a status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800145 status=0 rc=0 errno=0
+UVM request=0x19 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x9067 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x5e size=40 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0101 status=0 rc=0 errno=0
+RM fd=19 escape=0xc9 size=4 rc=0 errno=0
+RM fd=19 escape=0xce size=16 rc=0 errno=0
+RM fd=19 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0101 status=0 rc=0 errno=0
+RM fd=21 escape=0xc9 size=4 rc=0 errno=0
+RM fd=21 escape=0xce size=16 rc=0 errno=0
+RM fd=21 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0101 status=0 rc=0 errno=0
+RM fd=23 escape=0xc9 size=4 rc=0 errno=0
+RM fd=23 escape=0xce size=16 rc=0 errno=0
+RM fd=23 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=14 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=14 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=14 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=14 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x83de status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=26 escape=0xc9 size=4 rc=0 errno=0
+RM fd=26 escape=0xce size=16 rc=0 errno=0
+RM fd=26 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=28 escape=0xc9 size=4 rc=0 errno=0
+RM fd=28 escape=0xce size=16 rc=0 errno=0
+RM fd=28 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=30 escape=0xc9 size=4 rc=0 errno=0
+RM fd=30 escape=0xce size=16 rc=0 errno=0
+RM fd=30 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=32 escape=0xc9 size=4 rc=0 errno=0
+RM fd=32 escape=0xce size=16 rc=0 errno=0
+RM fd=32 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x83de0309 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801210 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0103 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2a cmd=0x801909 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0x5c000003 size=132 first=0,0x6c736554,0x31562061,0x532d3030
+RM fd=8 escape=0x2a cmd=0x20803601 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800145 status=0 rc=0 errno=0
+UVM request=0x19 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x9067 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x5e size=40 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3c0 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801218 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0101 status=0 rc=0 errno=0
+RM fd=37 escape=0xc9 size=4 rc=0 errno=0
+RM fd=37 escape=0xce size=16 rc=0 errno=0
+RM fd=37 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0101 status=0 rc=0 errno=0
+RM fd=39 escape=0xc9 size=4 rc=0 errno=0
+RM fd=39 escape=0xce size=16 rc=0 errno=0
+RM fd=39 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc36f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x80170d status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0xc3b5 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0101 status=0 rc=0 errno=0
+RM fd=41 escape=0xc9 size=4 rc=0 errno=0
+RM fd=41 escape=0xce size=16 rc=0 errno=0
+RM fd=41 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2a cmd=0x2080012f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080012f status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080200a status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=12 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=12 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=12 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=12 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=12 escape=0x27 size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x83de status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x3e status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=8 escape=0x4e size=56 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=44 escape=0xc9 size=4 rc=0 errno=0
+RM fd=44 escape=0xce size=16 rc=0 errno=0
+RM fd=44 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=46 escape=0xc9 size=4 rc=0 errno=0
+RM fd=46 escape=0xce size=16 rc=0 errno=0
+RM fd=46 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=48 escape=0xc9 size=4 rc=0 errno=0
+RM fd=48 escape=0xce size=16 rc=0 errno=0
+RM fd=48 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=50 escape=0xc9 size=4 rc=0 errno=0
+RM fd=50 escape=0xce size=16 rc=0 errno=0
+RM fd=50 escape=0x2b class=0x79 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x83de0309 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20801210 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0103 status=0 rc=0 errno=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2a cmd=0x801909 status=0 rc=0 errno=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x34 size=28 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x503c0104 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x2b class=0x40 status=0 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x503c0104 status=0 rc=0 errno=0
+UVM request=0x21 status=0
+cuCtxEnablePeerAccess 0000:09:00.0->0000:04:00.0
+RM fd=8 escape=0x2b class=0x503b status=0 rc=0 errno=0
+UVM request=0x1d status=0
+UVM request=0x21 status=0
+UVM request=0x21 status=0
+cuCtxEnablePeerAccess 0000:04:00.0->0000:09:00.0
+UVM request=0x21 status=0
+UVM request=0x21 status=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=46 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=48 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=44 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=50 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0105 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x801909 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+UVM request=0x1e status=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080200a status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=37 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=39 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=41 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x503c0105 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x503c0105 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800146 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=28 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=30 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=26 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=32 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0xa06c0105 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x801909 status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x2080200a status=0 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=19 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=21 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=23 escape=0xcf size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x4f size=32 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x29 size=16 rc=0 errno=0
+RM fd=8 escape=0x2a cmd=0x20800146 status=0 rc=0 errno=0
+{
+  "kernel": "6.18.65-1-cachyos-lts",
+  "bytes_per_direction": 16777216,
+  "rounds": 5,
+  "devices": [
+    {
+      "bdf": "0000:09:00.0",
+      "name": "NVIDIA GeForce RTX 3070",
+      "owner": "nvidia_rs"
+    },
+    {
+      "bdf": "0000:04:00.0",
+      "name": "Tesla V100-SXM2-16GB",
+      "owner": "nvidia_rs"
+    }
+  ],
+  "peer_caps": {
+    "0000:09:00.0->0000:04:00.0": true,
+    "0000:04:00.0->0000:09:00.0": true
+  },
+  "peer_attributes": {
+    "0000:09:00.0->0000:04:00.0": {
+      "performance_rank": {
+        "status": 0,
+        "value": 1
+      },
+      "access_supported": {
+        "status": 0,
+        "value": 1
+      },
+      "native_atomics_supported": {
+        "status": 0,
+        "value": 0
+      },
+      "enable": {
+        "status": 0,
+        "name": "CUDA_SUCCESS"
+      }
+    },
+    "0000:04:00.0->0000:09:00.0": {
+      "performance_rank": {
+        "status": 0,
+        "value": 1
+      },
+      "access_supported": {
+        "status": 0,
+        "value": 1
+      },
+      "native_atomics_supported": {
+        "status": 0,
+        "value": 0
+      },
+      "enable": {
+        "status": 0,
+        "name": "CUDA_SUCCESS"
+      }
+    }
+  },
+  "measurements": {
+    "local:0000:09:00.0": {
+      "median_GB_s": 108.823,
+      "times_ms": [
+        0.168,
+        0.163,
+        0.152,
+        0.15,
+        0.154
+      ],
+      "verified_bytes": 100663296
+    },
+    "local:0000:04:00.0": {
+      "median_GB_s": 115.601,
+      "times_ms": [
+        0.146,
+        0.137,
+        0.145,
+        0.149,
+        0.14
+      ],
+      "verified_bytes": 100663296
+    },
+    "direct_write:0000:09:00.0->0000:04:00.0": {
+      "median_GB_s": 3.271,
+      "times_ms": [
+        5.146,
+        5.137,
+        5.129,
+        5.123,
+        5.123
+      ],
+      "verified_bytes": 100663296
+    },
+    "direct_write:0000:04:00.0->0000:09:00.0": {
+      "median_GB_s": 3.351,
+      "times_ms": [
+        5.008,
+        5.02,
+        5.007,
+        5.006,
+        5.007
+      ],
+      "verified_bytes": 100663296
+    },
+    "direct_write:simultaneous": {
+      "median_GB_s": 6.103,
+      "times_ms": [
+        5.505,
+        5.497,
+        5.498,
+        5.497,
+        5.499
+      ],
+      "verified_bytes": 201326592
+    },
+    "pageable_host:0000:09:00.0->0000:04:00.0": {
+      "median_GB_s": 2.534,
+      "times_ms": [
+        6.634,
+        6.62,
+        6.622,
+        6.634,
+        6.62
+      ],
+      "verified_bytes": 100663296
+    },
+    "pageable_host:0000:04:00.0->0000:09:00.0": {
+      "median_GB_s": 2.595,
+      "times_ms": [
+        6.467,
+        6.466,
+        6.465,
+        6.461,
+        6.462
+      ],
+      "verified_bytes": 100663296
+    }
+  },
+  "mode": "nvdriver",
+  "bidirectional_p2p_passed": true
+}
+
+=== Vulkan offscreen (nvdriver) ===
+Log: /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/vulkan-nvdriver-8wl9sf7b.log
+Mode: real
+Staging directory: /tmp/rmapi-ns-pj8edu1_
+
+ 1. [planned] namespace: unshare(CLONE_NEWNS); abort unless /proc/self/ns/mnt differs from its value before the call and from the parent process's
+ 2. [planned] mount: make every mount private so nothing propagates to the host
+      mount(source=None, target=/, fstype=None, flags=rec|private, data=None)
+ 3. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/dev
+ 4. [planned] mount: fresh tmpfs for the namespace's /dev; nodev: a device node created in it cannot be opened
+      mount(source=tmpfs, target=/tmp/rmapi-ns-pj8edu1_/dev, fstype=tmpfs, flags=nosuid|nodev|noexec, data=mode=0755,size=1024k)
+ 5. [planned] write_file: empty mount point for /dev/null
+      /tmp/rmapi-ns-pj8edu1_/dev/null mode 0644 content ''
+ 6. [planned] mount: bind /dev/null (generic node; char 1:3 mode 0666 owner 0:0) as /dev/null
+      mount(source=/dev/null, target=/tmp/rmapi-ns-pj8edu1_/dev/null, fstype=None, flags=bind, data=None)
+ 7. [planned] write_file: empty mount point for /dev/zero
+      /tmp/rmapi-ns-pj8edu1_/dev/zero mode 0644 content ''
+ 8. [planned] mount: bind /dev/zero (generic node; char 1:5 mode 0666 owner 0:0) as /dev/zero
+      mount(source=/dev/zero, target=/tmp/rmapi-ns-pj8edu1_/dev/zero, fstype=None, flags=bind, data=None)
+ 9. [planned] write_file: empty mount point for /dev/full
+      /tmp/rmapi-ns-pj8edu1_/dev/full mode 0644 content ''
+10. [planned] mount: bind /dev/full (generic node; char 1:7 mode 0666 owner 0:0) as /dev/full
+      mount(source=/dev/full, target=/tmp/rmapi-ns-pj8edu1_/dev/full, fstype=None, flags=bind, data=None)
+11. [planned] write_file: empty mount point for /dev/random
+      /tmp/rmapi-ns-pj8edu1_/dev/random mode 0644 content ''
+12. [planned] mount: bind /dev/random (generic node; char 1:8 mode 0666 owner 0:0) as /dev/random
+      mount(source=/dev/random, target=/tmp/rmapi-ns-pj8edu1_/dev/random, fstype=None, flags=bind, data=None)
+13. [planned] write_file: empty mount point for /dev/urandom
+      /tmp/rmapi-ns-pj8edu1_/dev/urandom mode 0644 content ''
+14. [planned] mount: bind /dev/urandom (generic node; char 1:9 mode 0666 owner 0:0) as /dev/urandom
+      mount(source=/dev/urandom, target=/tmp/rmapi-ns-pj8edu1_/dev/urandom, fstype=None, flags=bind, data=None)
+15. [planned] write_file: empty mount point for /dev/tty
+      /tmp/rmapi-ns-pj8edu1_/dev/tty mode 0644 content ''
+16. [planned] mount: bind /dev/tty (generic node; char 5:0 mode 0666 owner 0:5) as /dev/tty
+      mount(source=/dev/tty, target=/tmp/rmapi-ns-pj8edu1_/dev/tty, fstype=None, flags=bind, data=None)
+17. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/fd -> /proc/self/fd
+18. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/stdin -> /proc/self/fd/0
+19. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/stdout -> /proc/self/fd/1
+20. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/stderr -> /proc/self/fd/2
+21. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/ptmx -> pts/ptmx
+22. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/dev/pts
+23. [planned] mount: host pseudo-terminals
+      mount(source=/dev/pts, target=/tmp/rmapi-ns-pj8edu1_/dev/pts, fstype=None, flags=bind, data=None)
+24. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/dev/shm
+25. [planned] mount: private, writable /dev/shm
+      mount(source=tmpfs, target=/tmp/rmapi-ns-pj8edu1_/dev/shm, fstype=tmpfs, flags=nosuid|nodev, data=mode=1777)
+26. [planned] write_file: empty mount point for /dev/nvidiactl
+      /tmp/rmapi-ns-pj8edu1_/dev/nvidiactl mode 0644 content ''
+27. [planned] mount: bind /dev/nvidia-rs-rmapi-ctl (Rust control node; char 10:261 mode 0666 owner 0:0) as /dev/nvidiactl
+      mount(source=/dev/nvidia-rs-rmapi-ctl, target=/tmp/rmapi-ns-pj8edu1_/dev/nvidiactl, fstype=None, flags=bind, data=None)
+28. [planned] write_file: empty mount point for /dev/nvidia0
+      /tmp/rmapi-ns-pj8edu1_/dev/nvidia0 mode 0644 content ''
+29. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu0 (Rust GPU node; char 10:264 mode 0666 owner 0:0) as /dev/nvidia0
+      mount(source=/dev/nvidia-rs-rmapi-gpu0, target=/tmp/rmapi-ns-pj8edu1_/dev/nvidia0, fstype=None, flags=bind, data=None)
+30. [planned] write_file: empty mount point for /dev/nvidia1
+      /tmp/rmapi-ns-pj8edu1_/dev/nvidia1 mode 0644 content ''
+31. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu1 (Rust GPU node; char 10:266 mode 0666 owner 0:0) as /dev/nvidia1
+      mount(source=/dev/nvidia-rs-rmapi-gpu1, target=/tmp/rmapi-ns-pj8edu1_/dev/nvidia1, fstype=None, flags=bind, data=None)
+32. [planned] write_file: empty mount point for /dev/nvidia-uvm
+      /tmp/rmapi-ns-pj8edu1_/dev/nvidia-uvm mode 0644 content ''
+33. [planned] mount: bind /dev/nvidia-rs-uvm (Rust UVM node; char 10:262 mode 0666 owner 0:0) as /dev/nvidia-uvm
+      mount(source=/dev/nvidia-rs-uvm, target=/tmp/rmapi-ns-pj8edu1_/dev/nvidia-uvm, fstype=None, flags=bind, data=None)
+34. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/dev/char
+35. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/char/195:255 -> ../nvidiactl
+36. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/char/195:0 -> ../nvidia0
+37. [planned] symlink: /tmp/rmapi-ns-pj8edu1_/dev/char/195:1 -> ../nvidia1
+38. [planned] mount: make the staged /dev read-only: mknod, remove and chmod fail in it
+      mount(source=None, target=/tmp/rmapi-ns-pj8edu1_/dev, fstype=None, flags=remount|bind|rdonly|nosuid|nodev|noexec, data=None)
+39. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/proc-driver-nvidia
+40. [planned] write_file: params with ModifyDeviceFiles: 0 (key list copied from the host)
+      /tmp/rmapi-ns-pj8edu1_/proc-driver-nvidia/params mode 0444 content 4 lines
+41. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/proc-driver-nvidia/gpus
+42. [planned] mkdir: create empty directory /tmp/rmapi-ns-pj8edu1_/proc-driver-nvidia/gpus/0000:04:00.0 for GPU 0: numa_status stays absent (ENOENT, as under the original); no information file
+43. [planned] mkdir: create empty directory /tmp/rmapi-ns-pj8edu1_/proc-driver-nvidia/gpus/0000:09:00.0 for GPU 1: numa_status stays absent (ENOENT, as under the original); no information file
+44. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/sys-module
+45. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/sys-module/.host
+46. [planned] mount: keep the host's /sys/module reachable below the cover
+      mount(source=/sys/module, target=/tmp/rmapi-ns-pj8edu1_/sys-module/.host, fstype=None, flags=bind, data=None)
+47. [planned] symlink_farm: 211 symlinks /tmp/rmapi-ns-pj8edu1_/sys-module/<entry> -> .host/<entry>
+48. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/sys-module/nvidia
+49. [planned] write_file: initstate for the absent module nvidia
+      /tmp/rmapi-ns-pj8edu1_/sys-module/nvidia/initstate mode 0444 content 'live\n'
+50. [planned] mkdir: create directory /tmp/rmapi-ns-pj8edu1_/sys-module/nvidia_uvm
+51. [planned] write_file: initstate for the absent module nvidia_uvm
+      /tmp/rmapi-ns-pj8edu1_/sys-module/nvidia_uvm/initstate mode 0444 content 'live\n'
+52. [planned] write_file: non-executable file to mask nvidia-modprobe
+      /tmp/rmapi-ns-pj8edu1_/nvidia-modprobe-mask mode 0644 content ''
+53. [planned] mount: cover /proc/driver/nvidia (hides the original's files, including capabilities/)
+      mount(source=/tmp/rmapi-ns-pj8edu1_/proc-driver-nvidia, target=/proc/driver/nvidia, fstype=None, flags=bind, data=None)
+54. [planned] mount: cover /sys/module with the staged directory (host entries appear as symlinks into /sys/module/.host; entries created later on the host do not appear)
+      mount(source=/tmp/rmapi-ns-pj8edu1_/sys-module, target=/sys/module, fstype=None, flags=bind|rec, data=None)
+55. [planned] mount: mask /usr/bin/nvidia-modprobe so the libraries cannot run it (it would load modules and create nodes of the original driver)
+      mount(source=/tmp/rmapi-ns-pj8edu1_/nvidia-modprobe-mask, target=/usr/bin/nvidia-modprobe, fstype=None, flags=bind, data=None)
+56. [planned] mount: replace /dev; the host's /dev is no longer reachable by path
+      mount(source=/tmp/rmapi-ns-pj8edu1_/dev, target=/dev, fstype=None, flags=move, data=None)
+57. [planned] verify_dev: stat every entry of /dev and /dev/char (no open): abort if any has a major of the original driver, or if /dev/nvidiactl is not the Rust control node
+58. [planned] environment: environment is inherited unchanged; the launcher sets no variable
+59. [planned] exec: execvp env VK_DRIVER_FILES=/usr/share/vulkan/icd.d/nvidia_icd.json LD_PRELOAD=/home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/../work/nvdriver-offscreen/rmapi-trace.so /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/../work/nvdriver-offscreen/probe /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/../work/nvdriver-offscreen/vert.spv /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/../work/nvdriver-offscreen/frag.spv
+RM fd=3 escape=0xd2 size=72 rc=0 errno=0
+RM fd=3 escape=0xd6 size=8 rc=0 errno=0
+RM fd=3 escape=0xc8 size=2304 rc=0 errno=0
+RM fd=3 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x214 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x288 status=0 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x400 gpu1=0xffffffff
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=5 escape=0xc9 size=4 rc=0 errno=0
+RM fd=5 escape=0xd7 size=560 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xfade0001 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=6 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xfade0002 size=16 first=0x140,0,0xa1,0
+RM fd=3 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xfade0002 size=132 first=0,0x6c736554,0x31562061,0x532d3030
+RM fd=3 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0000b handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00000 out_attr=0xa800000 out_attr2=0x9 out_format=0 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=7 escape=0xd4 size=128 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x900 gpu1=0xffffffff
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=9 escape=0xc9 size=4 rc=0 errno=0
+RM fd=9 escape=0xd7 size=560 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xfade0004 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=10 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xfade0005 size=16 first=0x170,0x4,0xa1,0x1
+RM fd=3 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xfade0005 size=132 first=0,0x4449564e,0x47204149,0x726f4665
+RM fd=3 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0000b handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00001 out_attr=0xa800000 out_attr2=0x9 out_format=0 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=11 escape=0xd4 size=128 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x275 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x275 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=12 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xbfef0300 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=3 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0xa083 status=0 rc=0 errno=0
+RM fd=3 escape=0x34 size=28 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x80180d status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x801806 status=0 rc=0 errno=0
+RM VA_CAPS device=0xbfef0300 space=0 bits=49 big=65536 base=0x100000 mask=0x211000
+RM fd=3 escape=0x2a cmd=0x801301 status=0 rc=0 errno=0
+RM cap-table cmd=0x801301 object=0xbfef0300 bytes=0b0112
+RM fd=3 escape=0x2a cmd=0x801701 status=0 rc=0 errno=0
+RM cap-table cmd=0x801701 object=0xbfef0300 bytes=0620
+RM fd=3 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x801102 status=0 rc=0 errno=0
+RM cap-table cmd=0x801102 object=0xbfef0300 bytes=b02e000000000001000000100108001010008000048000
+RM fd=3 escape=0x2a cmd=0x801104 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbfef0301 count=6 0x2=0 0xb=0x5 0xd=0x20000000 0x32=0 0xc=0x5 0=0x3
+RM fd=3 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfef0301 0xb=0x1000 0x18=0 0x36=0 0x24=0 0x1b=0x600000 0x7=0x1000000
+RM fd=3 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfef0301 0x4=0x10
+RM fd=3 escape=0x2a cmd=0x20801315 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801352 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800102 status=0x1f rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x216 status=0 rc=0 errno=0
+RM params cmd=0x216 gpu0=0x400 gpu1=0xffffffff
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x216 status=0 rc=0 errno=0
+RM params cmd=0x216 gpu0=0x900 gpu1=0xffffffff
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0xd2 size=72 rc=0 errno=0
+RM fd=3 escape=0xd6 size=8 rc=0 errno=0
+RM fd=3 escape=0xc8 size=2304 rc=0 errno=0
+RM fd=3 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x214 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x400 gpu1=0xffffffff
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=5 escape=0xc9 size=4 rc=0 errno=0
+RM fd=5 escape=0xd7 size=560 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xfade0001 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=6 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xfade0002 size=16 first=0x140,0,0xa1,0
+RM fd=3 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xfade0002 size=132 first=0,0x6c736554,0x31562061,0x532d3030
+RM fd=3 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0000e handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00000 out_attr=0xa800000 out_attr2=0x9 out_format=0 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=7 escape=0xd4 size=128 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x900 gpu1=0xffffffff
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=9 escape=0xc9 size=4 rc=0 errno=0
+RM fd=9 escape=0xd7 size=560 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xfade0004 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=10 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xfade0005 size=16 first=0x170,0x4,0xa1,0x1
+RM fd=3 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xfade0005 size=132 first=0,0x4449564e,0x47204149,0x726f4665
+RM fd=3 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0000e handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00001 out_attr=0xa800000 out_attr2=0x9 out_format=0 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=11 escape=0xd4 size=128 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x275 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x275 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=12 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xbfef0300 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=3 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0xc9 size=4 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=3 escape=0x2b class=0xa083 status=0 rc=0 errno=0
+RM fd=3 escape=0x34 size=28 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x80180d status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x801806 status=0 rc=0 errno=0
+RM VA_CAPS device=0xbfef0300 space=0 bits=49 big=65536 base=0x100000 mask=0x211000
+RM fd=3 escape=0x2a cmd=0x801301 status=0 rc=0 errno=0
+RM cap-table cmd=0x801301 object=0xbfef0300 bytes=0b0112
+RM fd=3 escape=0x2a cmd=0x801701 status=0 rc=0 errno=0
+RM cap-table cmd=0x801701 object=0xbfef0300 bytes=0620
+RM fd=3 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x801102 status=0 rc=0 errno=0
+RM cap-table cmd=0x801102 object=0xbfef0300 bytes=b02e000000000001000000100108001010008000048000
+RM fd=3 escape=0x2a cmd=0x801104 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbfef0301 count=6 0x2=0 0xb=0x5 0xd=0x20000000 0x32=0 0xc=0x5 0=0x3
+RM fd=3 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfef0301 0xb=0x1000 0x18=0 0x36=0 0x24=0 0x1b=0x600000 0x7=0x1000000
+RM fd=3 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfef0301 0x4=0x10
+RM fd=3 escape=0x2a cmd=0x20801315 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20801352 status=0 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x20800102 status=0x1f rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x216 status=0 rc=0 errno=0
+RM params cmd=0x216 gpu0=0x400 gpu1=0xffffffff
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+RM fd=3 escape=0x2a cmd=0x216 status=0 rc=0 errno=0
+RM params cmd=0x216 gpu0=0x900 gpu1=0xffffffff
+RM fd=3 escape=0x29 size=16 rc=0 errno=0
+vkCreateInstance(&instance_info, NULL, &instance): VkResult -9
+Mode: real
+Staging directory: /tmp/rmapi-ns-llu6g2g9
+
+ 1. [planned] namespace: unshare(CLONE_NEWNS); abort unless /proc/self/ns/mnt differs from its value before the call and from the parent process's
+ 2. [planned] mount: make every mount private so nothing propagates to the host
+      mount(source=None, target=/, fstype=None, flags=rec|private, data=None)
+ 3. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/dev
+ 4. [planned] mount: fresh tmpfs for the namespace's /dev; nodev: a device node created in it cannot be opened
+      mount(source=tmpfs, target=/tmp/rmapi-ns-llu6g2g9/dev, fstype=tmpfs, flags=nosuid|nodev|noexec, data=mode=0755,size=1024k)
+ 5. [planned] write_file: empty mount point for /dev/null
+      /tmp/rmapi-ns-llu6g2g9/dev/null mode 0644 content ''
+ 6. [planned] mount: bind /dev/null (generic node; char 1:3 mode 0666 owner 0:0) as /dev/null
+      mount(source=/dev/null, target=/tmp/rmapi-ns-llu6g2g9/dev/null, fstype=None, flags=bind, data=None)
+ 7. [planned] write_file: empty mount point for /dev/zero
+      /tmp/rmapi-ns-llu6g2g9/dev/zero mode 0644 content ''
+ 8. [planned] mount: bind /dev/zero (generic node; char 1:5 mode 0666 owner 0:0) as /dev/zero
+      mount(source=/dev/zero, target=/tmp/rmapi-ns-llu6g2g9/dev/zero, fstype=None, flags=bind, data=None)
+ 9. [planned] write_file: empty mount point for /dev/full
+      /tmp/rmapi-ns-llu6g2g9/dev/full mode 0644 content ''
+10. [planned] mount: bind /dev/full (generic node; char 1:7 mode 0666 owner 0:0) as /dev/full
+      mount(source=/dev/full, target=/tmp/rmapi-ns-llu6g2g9/dev/full, fstype=None, flags=bind, data=None)
+11. [planned] write_file: empty mount point for /dev/random
+      /tmp/rmapi-ns-llu6g2g9/dev/random mode 0644 content ''
+12. [planned] mount: bind /dev/random (generic node; char 1:8 mode 0666 owner 0:0) as /dev/random
+      mount(source=/dev/random, target=/tmp/rmapi-ns-llu6g2g9/dev/random, fstype=None, flags=bind, data=None)
+13. [planned] write_file: empty mount point for /dev/urandom
+      /tmp/rmapi-ns-llu6g2g9/dev/urandom mode 0644 content ''
+14. [planned] mount: bind /dev/urandom (generic node; char 1:9 mode 0666 owner 0:0) as /dev/urandom
+      mount(source=/dev/urandom, target=/tmp/rmapi-ns-llu6g2g9/dev/urandom, fstype=None, flags=bind, data=None)
+15. [planned] write_file: empty mount point for /dev/tty
+      /tmp/rmapi-ns-llu6g2g9/dev/tty mode 0644 content ''
+16. [planned] mount: bind /dev/tty (generic node; char 5:0 mode 0666 owner 0:5) as /dev/tty
+      mount(source=/dev/tty, target=/tmp/rmapi-ns-llu6g2g9/dev/tty, fstype=None, flags=bind, data=None)
+17. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/fd -> /proc/self/fd
+18. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/stdin -> /proc/self/fd/0
+19. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/stdout -> /proc/self/fd/1
+20. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/stderr -> /proc/self/fd/2
+21. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/ptmx -> pts/ptmx
+22. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/dev/pts
+23. [planned] mount: host pseudo-terminals
+      mount(source=/dev/pts, target=/tmp/rmapi-ns-llu6g2g9/dev/pts, fstype=None, flags=bind, data=None)
+24. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/dev/shm
+25. [planned] mount: private, writable /dev/shm
+      mount(source=tmpfs, target=/tmp/rmapi-ns-llu6g2g9/dev/shm, fstype=tmpfs, flags=nosuid|nodev, data=mode=1777)
+26. [planned] write_file: empty mount point for /dev/nvidiactl
+      /tmp/rmapi-ns-llu6g2g9/dev/nvidiactl mode 0644 content ''
+27. [planned] mount: bind /dev/nvidia-rs-rmapi-ctl (Rust control node; char 10:261 mode 0666 owner 0:0) as /dev/nvidiactl
+      mount(source=/dev/nvidia-rs-rmapi-ctl, target=/tmp/rmapi-ns-llu6g2g9/dev/nvidiactl, fstype=None, flags=bind, data=None)
+28. [planned] write_file: empty mount point for /dev/nvidia0
+      /tmp/rmapi-ns-llu6g2g9/dev/nvidia0 mode 0644 content ''
+29. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu0 (Rust GPU node; char 10:264 mode 0666 owner 0:0) as /dev/nvidia0
+      mount(source=/dev/nvidia-rs-rmapi-gpu0, target=/tmp/rmapi-ns-llu6g2g9/dev/nvidia0, fstype=None, flags=bind, data=None)
+30. [planned] write_file: empty mount point for /dev/nvidia1
+      /tmp/rmapi-ns-llu6g2g9/dev/nvidia1 mode 0644 content ''
+31. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu1 (Rust GPU node; char 10:266 mode 0666 owner 0:0) as /dev/nvidia1
+      mount(source=/dev/nvidia-rs-rmapi-gpu1, target=/tmp/rmapi-ns-llu6g2g9/dev/nvidia1, fstype=None, flags=bind, data=None)
+32. [planned] write_file: empty mount point for /dev/nvidia-uvm
+      /tmp/rmapi-ns-llu6g2g9/dev/nvidia-uvm mode 0644 content ''
+33. [planned] mount: bind /dev/nvidia-rs-uvm (Rust UVM node; char 10:262 mode 0666 owner 0:0) as /dev/nvidia-uvm
+      mount(source=/dev/nvidia-rs-uvm, target=/tmp/rmapi-ns-llu6g2g9/dev/nvidia-uvm, fstype=None, flags=bind, data=None)
+34. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/dev/char
+35. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/char/195:255 -> ../nvidiactl
+36. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/char/195:0 -> ../nvidia0
+37. [planned] symlink: /tmp/rmapi-ns-llu6g2g9/dev/char/195:1 -> ../nvidia1
+38. [planned] mount: make the staged /dev read-only: mknod, remove and chmod fail in it
+      mount(source=None, target=/tmp/rmapi-ns-llu6g2g9/dev, fstype=None, flags=remount|bind|rdonly|nosuid|nodev|noexec, data=None)
+39. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/proc-driver-nvidia
+40. [planned] write_file: params with ModifyDeviceFiles: 0 (key list copied from the host)
+      /tmp/rmapi-ns-llu6g2g9/proc-driver-nvidia/params mode 0444 content 4 lines
+41. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/proc-driver-nvidia/gpus
+42. [planned] mkdir: create empty directory /tmp/rmapi-ns-llu6g2g9/proc-driver-nvidia/gpus/0000:04:00.0 for GPU 0: numa_status stays absent (ENOENT, as under the original); no information file
+43. [planned] mkdir: create empty directory /tmp/rmapi-ns-llu6g2g9/proc-driver-nvidia/gpus/0000:09:00.0 for GPU 1: numa_status stays absent (ENOENT, as under the original); no information file
+44. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/sys-module
+45. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/sys-module/.host
+46. [planned] mount: keep the host's /sys/module reachable below the cover
+      mount(source=/sys/module, target=/tmp/rmapi-ns-llu6g2g9/sys-module/.host, fstype=None, flags=bind, data=None)
+47. [planned] symlink_farm: 211 symlinks /tmp/rmapi-ns-llu6g2g9/sys-module/<entry> -> .host/<entry>
+48. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/sys-module/nvidia
+49. [planned] write_file: initstate for the absent module nvidia
+      /tmp/rmapi-ns-llu6g2g9/sys-module/nvidia/initstate mode 0444 content 'live\n'
+50. [planned] mkdir: create directory /tmp/rmapi-ns-llu6g2g9/sys-module/nvidia_uvm
+51. [planned] write_file: initstate for the absent module nvidia_uvm
+      /tmp/rmapi-ns-llu6g2g9/sys-module/nvidia_uvm/initstate mode 0444 content 'live\n'
+52. [planned] write_file: non-executable file to mask nvidia-modprobe
+      /tmp/rmapi-ns-llu6g2g9/nvidia-modprobe-mask mode 0644 content ''
+53. [planned] mount: cover /proc/driver/nvidia (hides the original's files, including capabilities/)
+      mount(source=/tmp/rmapi-ns-llu6g2g9/proc-driver-nvidia, target=/proc/driver/nvidia, fstype=None, flags=bind, data=None)
+54. [planned] mount: cover /sys/module with the staged directory (host entries appear as symlinks into /sys/module/.host; entries created later on the host do not appear)
+      mount(source=/tmp/rmapi-ns-llu6g2g9/sys-module, target=/sys/module, fstype=None, flags=bind|rec, data=None)
+55. [planned] mount: mask /usr/bin/nvidia-modprobe so the libraries cannot run it (it would load modules and create nodes of the original driver)
+      mount(source=/tmp/rmapi-ns-llu6g2g9/nvidia-modprobe-mask, target=/usr/bin/nvidia-modprobe, fstype=None, flags=bind, data=None)
+56. [planned] mount: replace /dev; the host's /dev is no longer reachable by path
+      mount(source=/tmp/rmapi-ns-llu6g2g9/dev, target=/dev, fstype=None, flags=move, data=None)
+57. [planned] verify_dev: stat every entry of /dev and /dev/char (no open): abort if any has a major of the original driver, or if /dev/nvidiactl is not the Rust control node
+58. [planned] environment: environment is inherited unchanged; the launcher sets no variable
+59. [planned] exec: execvp bash /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-media.sh
+[h264_nvenc @ 0x55a730b0bc00] OpenEncodeSessionEx failed: unsupported device (2): (no details)
+[h264_nvenc @ 0x55a730b0bc00] No capable devices found
+[vost#0:0/h264_nvenc @ 0x55a730b29b80] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0x55a730b44ec0] Error sending frames to consumers: Generic error in an external library
+[vf#0:0 @ 0x55a730b44ec0] Task finished with error code: -542398533 (Generic error in an external library)
+[vf#0:0 @ 0x55a730b44ec0] Terminating thread with return code -542398533 (Generic error in an external library)
+[vost#0:0/h264_nvenc @ 0x55a730b29b80] Could not open encoder before EOF
+[vost#0:0/h264_nvenc @ 0x55a730b29b80] Task finished with error code: -22 (Invalid argument)
+[vost#0:0/h264_nvenc @ 0x55a730b29b80] Terminating thread with return code -22 (Invalid argument)
+[out#0/h264 @ 0x55a730b293c0] Nothing was written into output file, because at least one of its streams received no packets.
+UVM managed page GPU 0000:04:00.0
+Mode: real
+Staging directory: /tmp/rmapi-ns-n8s864zf
+
+ 1. [planned] namespace: unshare(CLONE_NEWNS); abort unless /proc/self/ns/mnt differs from its value before the call and from the parent process's
+ 2. [planned] mount: make every mount private so nothing propagates to the host
+      mount(source=None, target=/, fstype=None, flags=rec|private, data=None)
+ 3. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/dev
+ 4. [planned] mount: fresh tmpfs for the namespace's /dev; nodev: a device node created in it cannot be opened
+      mount(source=tmpfs, target=/tmp/rmapi-ns-n8s864zf/dev, fstype=tmpfs, flags=nosuid|nodev|noexec, data=mode=0755,size=1024k)
+ 5. [planned] write_file: empty mount point for /dev/null
+      /tmp/rmapi-ns-n8s864zf/dev/null mode 0644 content ''
+ 6. [planned] mount: bind /dev/null (generic node; char 1:3 mode 0666 owner 0:0) as /dev/null
+      mount(source=/dev/null, target=/tmp/rmapi-ns-n8s864zf/dev/null, fstype=None, flags=bind, data=None)
+ 7. [planned] write_file: empty mount point for /dev/zero
+      /tmp/rmapi-ns-n8s864zf/dev/zero mode 0644 content ''
+ 8. [planned] mount: bind /dev/zero (generic node; char 1:5 mode 0666 owner 0:0) as /dev/zero
+      mount(source=/dev/zero, target=/tmp/rmapi-ns-n8s864zf/dev/zero, fstype=None, flags=bind, data=None)
+ 9. [planned] write_file: empty mount point for /dev/full
+      /tmp/rmapi-ns-n8s864zf/dev/full mode 0644 content ''
+10. [planned] mount: bind /dev/full (generic node; char 1:7 mode 0666 owner 0:0) as /dev/full
+      mount(source=/dev/full, target=/tmp/rmapi-ns-n8s864zf/dev/full, fstype=None, flags=bind, data=None)
+11. [planned] write_file: empty mount point for /dev/random
+      /tmp/rmapi-ns-n8s864zf/dev/random mode 0644 content ''
+12. [planned] mount: bind /dev/random (generic node; char 1:8 mode 0666 owner 0:0) as /dev/random
+      mount(source=/dev/random, target=/tmp/rmapi-ns-n8s864zf/dev/random, fstype=None, flags=bind, data=None)
+13. [planned] write_file: empty mount point for /dev/urandom
+      /tmp/rmapi-ns-n8s864zf/dev/urandom mode 0644 content ''
+14. [planned] mount: bind /dev/urandom (generic node; char 1:9 mode 0666 owner 0:0) as /dev/urandom
+      mount(source=/dev/urandom, target=/tmp/rmapi-ns-n8s864zf/dev/urandom, fstype=None, flags=bind, data=None)
+15. [planned] write_file: empty mount point for /dev/tty
+      /tmp/rmapi-ns-n8s864zf/dev/tty mode 0644 content ''
+16. [planned] mount: bind /dev/tty (generic node; char 5:0 mode 0666 owner 0:5) as /dev/tty
+      mount(source=/dev/tty, target=/tmp/rmapi-ns-n8s864zf/dev/tty, fstype=None, flags=bind, data=None)
+17. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/fd -> /proc/self/fd
+18. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/stdin -> /proc/self/fd/0
+19. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/stdout -> /proc/self/fd/1
+20. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/stderr -> /proc/self/fd/2
+21. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/ptmx -> pts/ptmx
+22. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/dev/pts
+23. [planned] mount: host pseudo-terminals
+      mount(source=/dev/pts, target=/tmp/rmapi-ns-n8s864zf/dev/pts, fstype=None, flags=bind, data=None)
+24. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/dev/shm
+25. [planned] mount: private, writable /dev/shm
+      mount(source=tmpfs, target=/tmp/rmapi-ns-n8s864zf/dev/shm, fstype=tmpfs, flags=nosuid|nodev, data=mode=1777)
+26. [planned] write_file: empty mount point for /dev/nvidiactl
+      /tmp/rmapi-ns-n8s864zf/dev/nvidiactl mode 0644 content ''
+27. [planned] mount: bind /dev/nvidia-rs-rmapi-ctl (Rust control node; char 10:261 mode 0666 owner 0:0) as /dev/nvidiactl
+      mount(source=/dev/nvidia-rs-rmapi-ctl, target=/tmp/rmapi-ns-n8s864zf/dev/nvidiactl, fstype=None, flags=bind, data=None)
+28. [planned] write_file: empty mount point for /dev/nvidia0
+      /tmp/rmapi-ns-n8s864zf/dev/nvidia0 mode 0644 content ''
+29. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu0 (Rust GPU node; char 10:264 mode 0666 owner 0:0) as /dev/nvidia0
+      mount(source=/dev/nvidia-rs-rmapi-gpu0, target=/tmp/rmapi-ns-n8s864zf/dev/nvidia0, fstype=None, flags=bind, data=None)
+30. [planned] write_file: empty mount point for /dev/nvidia1
+      /tmp/rmapi-ns-n8s864zf/dev/nvidia1 mode 0644 content ''
+31. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu1 (Rust GPU node; char 10:266 mode 0666 owner 0:0) as /dev/nvidia1
+      mount(source=/dev/nvidia-rs-rmapi-gpu1, target=/tmp/rmapi-ns-n8s864zf/dev/nvidia1, fstype=None, flags=bind, data=None)
+32. [planned] write_file: empty mount point for /dev/nvidia-uvm
+      /tmp/rmapi-ns-n8s864zf/dev/nvidia-uvm mode 0644 content ''
+33. [planned] mount: bind /dev/nvidia-rs-uvm (Rust UVM node; char 10:262 mode 0666 owner 0:0) as /dev/nvidia-uvm
+      mount(source=/dev/nvidia-rs-uvm, target=/tmp/rmapi-ns-n8s864zf/dev/nvidia-uvm, fstype=None, flags=bind, data=None)
+34. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/dev/char
+35. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/char/195:255 -> ../nvidiactl
+36. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/char/195:0 -> ../nvidia0
+37. [planned] symlink: /tmp/rmapi-ns-n8s864zf/dev/char/195:1 -> ../nvidia1
+38. [planned] mount: make the staged /dev read-only: mknod, remove and chmod fail in it
+      mount(source=None, target=/tmp/rmapi-ns-n8s864zf/dev, fstype=None, flags=remount|bind|rdonly|nosuid|nodev|noexec, data=None)
+39. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/proc-driver-nvidia
+40. [planned] write_file: params with ModifyDeviceFiles: 0 (key list copied from the host)
+      /tmp/rmapi-ns-n8s864zf/proc-driver-nvidia/params mode 0444 content 4 lines
+41. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/proc-driver-nvidia/gpus
+42. [planned] mkdir: create empty directory /tmp/rmapi-ns-n8s864zf/proc-driver-nvidia/gpus/0000:04:00.0 for GPU 0: numa_status stays absent (ENOENT, as under the original); no information file
+43. [planned] mkdir: create empty directory /tmp/rmapi-ns-n8s864zf/proc-driver-nvidia/gpus/0000:09:00.0 for GPU 1: numa_status stays absent (ENOENT, as under the original); no information file
+44. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/sys-module
+45. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/sys-module/.host
+46. [planned] mount: keep the host's /sys/module reachable below the cover
+      mount(source=/sys/module, target=/tmp/rmapi-ns-n8s864zf/sys-module/.host, fstype=None, flags=bind, data=None)
+47. [planned] symlink_farm: 211 symlinks /tmp/rmapi-ns-n8s864zf/sys-module/<entry> -> .host/<entry>
+48. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/sys-module/nvidia
+49. [planned] write_file: initstate for the absent module nvidia
+      /tmp/rmapi-ns-n8s864zf/sys-module/nvidia/initstate mode 0444 content 'live\n'
+50. [planned] mkdir: create directory /tmp/rmapi-ns-n8s864zf/sys-module/nvidia_uvm
+51. [planned] write_file: initstate for the absent module nvidia_uvm
+      /tmp/rmapi-ns-n8s864zf/sys-module/nvidia_uvm/initstate mode 0444 content 'live\n'
+52. [planned] write_file: non-executable file to mask nvidia-modprobe
+      /tmp/rmapi-ns-n8s864zf/nvidia-modprobe-mask mode 0644 content ''
+53. [planned] mount: cover /proc/driver/nvidia (hides the original's files, including capabilities/)
+      mount(source=/tmp/rmapi-ns-n8s864zf/proc-driver-nvidia, target=/proc/driver/nvidia, fstype=None, flags=bind, data=None)
+54. [planned] mount: cover /sys/module with the staged directory (host entries appear as symlinks into /sys/module/.host; entries created later on the host do not appear)
+      mount(source=/tmp/rmapi-ns-n8s864zf/sys-module, target=/sys/module, fstype=None, flags=bind|rec, data=None)
+55. [planned] mount: mask /usr/bin/nvidia-modprobe so the libraries cannot run it (it would load modules and create nodes of the original driver)
+      mount(source=/tmp/rmapi-ns-n8s864zf/nvidia-modprobe-mask, target=/usr/bin/nvidia-modprobe, fstype=None, flags=bind, data=None)
+56. [planned] mount: replace /dev; the host's /dev is no longer reachable by path
+      mount(source=/tmp/rmapi-ns-n8s864zf/dev, target=/dev, fstype=None, flags=move, data=None)
+57. [planned] verify_dev: stat every entry of /dev and /dev/char (no open): abort if any has a major of the original driver, or if /dev/nvidiactl is not the Rust control node
+58. [planned] environment: environment is inherited unchanged; the launcher sets no variable
+59. [planned] exec: execvp python3 /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-uvm.py 0000:04:00.0
+0000:04:00.0 UVM managed page PASS
+UVM managed page GPU 0000:09:00.0
+Mode: real
+Staging directory: /tmp/rmapi-ns-uv4h84sv
+
+ 1. [planned] namespace: unshare(CLONE_NEWNS); abort unless /proc/self/ns/mnt differs from its value before the call and from the parent process's
+ 2. [planned] mount: make every mount private so nothing propagates to the host
+      mount(source=None, target=/, fstype=None, flags=rec|private, data=None)
+ 3. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/dev
+ 4. [planned] mount: fresh tmpfs for the namespace's /dev; nodev: a device node created in it cannot be opened
+      mount(source=tmpfs, target=/tmp/rmapi-ns-uv4h84sv/dev, fstype=tmpfs, flags=nosuid|nodev|noexec, data=mode=0755,size=1024k)
+ 5. [planned] write_file: empty mount point for /dev/null
+      /tmp/rmapi-ns-uv4h84sv/dev/null mode 0644 content ''
+ 6. [planned] mount: bind /dev/null (generic node; char 1:3 mode 0666 owner 0:0) as /dev/null
+      mount(source=/dev/null, target=/tmp/rmapi-ns-uv4h84sv/dev/null, fstype=None, flags=bind, data=None)
+ 7. [planned] write_file: empty mount point for /dev/zero
+      /tmp/rmapi-ns-uv4h84sv/dev/zero mode 0644 content ''
+ 8. [planned] mount: bind /dev/zero (generic node; char 1:5 mode 0666 owner 0:0) as /dev/zero
+      mount(source=/dev/zero, target=/tmp/rmapi-ns-uv4h84sv/dev/zero, fstype=None, flags=bind, data=None)
+ 9. [planned] write_file: empty mount point for /dev/full
+      /tmp/rmapi-ns-uv4h84sv/dev/full mode 0644 content ''
+10. [planned] mount: bind /dev/full (generic node; char 1:7 mode 0666 owner 0:0) as /dev/full
+      mount(source=/dev/full, target=/tmp/rmapi-ns-uv4h84sv/dev/full, fstype=None, flags=bind, data=None)
+11. [planned] write_file: empty mount point for /dev/random
+      /tmp/rmapi-ns-uv4h84sv/dev/random mode 0644 content ''
+12. [planned] mount: bind /dev/random (generic node; char 1:8 mode 0666 owner 0:0) as /dev/random
+      mount(source=/dev/random, target=/tmp/rmapi-ns-uv4h84sv/dev/random, fstype=None, flags=bind, data=None)
+13. [planned] write_file: empty mount point for /dev/urandom
+      /tmp/rmapi-ns-uv4h84sv/dev/urandom mode 0644 content ''
+14. [planned] mount: bind /dev/urandom (generic node; char 1:9 mode 0666 owner 0:0) as /dev/urandom
+      mount(source=/dev/urandom, target=/tmp/rmapi-ns-uv4h84sv/dev/urandom, fstype=None, flags=bind, data=None)
+15. [planned] write_file: empty mount point for /dev/tty
+      /tmp/rmapi-ns-uv4h84sv/dev/tty mode 0644 content ''
+16. [planned] mount: bind /dev/tty (generic node; char 5:0 mode 0666 owner 0:5) as /dev/tty
+      mount(source=/dev/tty, target=/tmp/rmapi-ns-uv4h84sv/dev/tty, fstype=None, flags=bind, data=None)
+17. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/fd -> /proc/self/fd
+18. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/stdin -> /proc/self/fd/0
+19. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/stdout -> /proc/self/fd/1
+20. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/stderr -> /proc/self/fd/2
+21. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/ptmx -> pts/ptmx
+22. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/dev/pts
+23. [planned] mount: host pseudo-terminals
+      mount(source=/dev/pts, target=/tmp/rmapi-ns-uv4h84sv/dev/pts, fstype=None, flags=bind, data=None)
+24. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/dev/shm
+25. [planned] mount: private, writable /dev/shm
+      mount(source=tmpfs, target=/tmp/rmapi-ns-uv4h84sv/dev/shm, fstype=tmpfs, flags=nosuid|nodev, data=mode=1777)
+26. [planned] write_file: empty mount point for /dev/nvidiactl
+      /tmp/rmapi-ns-uv4h84sv/dev/nvidiactl mode 0644 content ''
+27. [planned] mount: bind /dev/nvidia-rs-rmapi-ctl (Rust control node; char 10:261 mode 0666 owner 0:0) as /dev/nvidiactl
+      mount(source=/dev/nvidia-rs-rmapi-ctl, target=/tmp/rmapi-ns-uv4h84sv/dev/nvidiactl, fstype=None, flags=bind, data=None)
+28. [planned] write_file: empty mount point for /dev/nvidia0
+      /tmp/rmapi-ns-uv4h84sv/dev/nvidia0 mode 0644 content ''
+29. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu0 (Rust GPU node; char 10:264 mode 0666 owner 0:0) as /dev/nvidia0
+      mount(source=/dev/nvidia-rs-rmapi-gpu0, target=/tmp/rmapi-ns-uv4h84sv/dev/nvidia0, fstype=None, flags=bind, data=None)
+30. [planned] write_file: empty mount point for /dev/nvidia1
+      /tmp/rmapi-ns-uv4h84sv/dev/nvidia1 mode 0644 content ''
+31. [planned] mount: bind /dev/nvidia-rs-rmapi-gpu1 (Rust GPU node; char 10:266 mode 0666 owner 0:0) as /dev/nvidia1
+      mount(source=/dev/nvidia-rs-rmapi-gpu1, target=/tmp/rmapi-ns-uv4h84sv/dev/nvidia1, fstype=None, flags=bind, data=None)
+32. [planned] write_file: empty mount point for /dev/nvidia-uvm
+      /tmp/rmapi-ns-uv4h84sv/dev/nvidia-uvm mode 0644 content ''
+33. [planned] mount: bind /dev/nvidia-rs-uvm (Rust UVM node; char 10:262 mode 0666 owner 0:0) as /dev/nvidia-uvm
+      mount(source=/dev/nvidia-rs-uvm, target=/tmp/rmapi-ns-uv4h84sv/dev/nvidia-uvm, fstype=None, flags=bind, data=None)
+34. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/dev/char
+35. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/char/195:255 -> ../nvidiactl
+36. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/char/195:0 -> ../nvidia0
+37. [planned] symlink: /tmp/rmapi-ns-uv4h84sv/dev/char/195:1 -> ../nvidia1
+38. [planned] mount: make the staged /dev read-only: mknod, remove and chmod fail in it
+      mount(source=None, target=/tmp/rmapi-ns-uv4h84sv/dev, fstype=None, flags=remount|bind|rdonly|nosuid|nodev|noexec, data=None)
+39. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/proc-driver-nvidia
+40. [planned] write_file: params with ModifyDeviceFiles: 0 (key list copied from the host)
+      /tmp/rmapi-ns-uv4h84sv/proc-driver-nvidia/params mode 0444 content 4 lines
+41. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/proc-driver-nvidia/gpus
+42. [planned] mkdir: create empty directory /tmp/rmapi-ns-uv4h84sv/proc-driver-nvidia/gpus/0000:04:00.0 for GPU 0: numa_status stays absent (ENOENT, as under the original); no information file
+43. [planned] mkdir: create empty directory /tmp/rmapi-ns-uv4h84sv/proc-driver-nvidia/gpus/0000:09:00.0 for GPU 1: numa_status stays absent (ENOENT, as under the original); no information file
+44. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/sys-module
+45. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/sys-module/.host
+46. [planned] mount: keep the host's /sys/module reachable below the cover
+      mount(source=/sys/module, target=/tmp/rmapi-ns-uv4h84sv/sys-module/.host, fstype=None, flags=bind, data=None)
+47. [planned] symlink_farm: 211 symlinks /tmp/rmapi-ns-uv4h84sv/sys-module/<entry> -> .host/<entry>
+48. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/sys-module/nvidia
+49. [planned] write_file: initstate for the absent module nvidia
+      /tmp/rmapi-ns-uv4h84sv/sys-module/nvidia/initstate mode 0444 content 'live\n'
+50. [planned] mkdir: create directory /tmp/rmapi-ns-uv4h84sv/sys-module/nvidia_uvm
+51. [planned] write_file: initstate for the absent module nvidia_uvm
+      /tmp/rmapi-ns-uv4h84sv/sys-module/nvidia_uvm/initstate mode 0444 content 'live\n'
+52. [planned] write_file: non-executable file to mask nvidia-modprobe
+      /tmp/rmapi-ns-uv4h84sv/nvidia-modprobe-mask mode 0644 content ''
+53. [planned] mount: cover /proc/driver/nvidia (hides the original's files, including capabilities/)
+      mount(source=/tmp/rmapi-ns-uv4h84sv/proc-driver-nvidia, target=/proc/driver/nvidia, fstype=None, flags=bind, data=None)
+54. [planned] mount: cover /sys/module with the staged directory (host entries appear as symlinks into /sys/module/.host; entries created later on the host do not appear)
+      mount(source=/tmp/rmapi-ns-uv4h84sv/sys-module, target=/sys/module, fstype=None, flags=bind|rec, data=None)
+55. [planned] mount: mask /usr/bin/nvidia-modprobe so the libraries cannot run it (it would load modules and create nodes of the original driver)
+      mount(source=/tmp/rmapi-ns-uv4h84sv/nvidia-modprobe-mask, target=/usr/bin/nvidia-modprobe, fstype=None, flags=bind, data=None)
+56. [planned] mount: replace /dev; the host's /dev is no longer reachable by path
+      mount(source=/tmp/rmapi-ns-uv4h84sv/dev, target=/dev, fstype=None, flags=move, data=None)
+57. [planned] verify_dev: stat every entry of /dev and /dev/char (no open): abort if any has a major of the original driver, or if /dev/nvidiactl is not the Rust control node
+58. [planned] environment: environment is inherited unchanged; the launcher sets no variable
+59. [planned] exec: execvp python3 /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-uvm.py 0000:09:00.0
+Traceback (most recent call last):
+  File "/home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-uvm.py", line 20, in verify
+    call("cuMemsetD8_v2", pointer, 0x5a, c.c_size_t(4096))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-uvm.py", line 10, in call
+    raise RuntimeError(f"{name}: CUDA status {rc}")
+RuntimeError: cuMemsetD8_v2: CUDA status 700
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-uvm.py", line 30, in <module>
+    verify(sys.argv[1])
+    ~~~~~~^^^^^^^^^^^^^
+  File "/home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-uvm.py", line 25, in verify
+    call("cuMemFree_v2", pointer)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/check-nvdriver-uvm.py", line 10, in call
+    raise RuntimeError(f"{name}: CUDA status {rc}")
+RuntimeError: cuMemFree_v2: CUDA status 700
+
+Коды завершения: CUDA/P2P=0, Vulkan=1, Display=1, NVENC/NVDEC=187, UVM=1

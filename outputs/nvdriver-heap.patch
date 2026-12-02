@@ -1,0 +1,133 @@
+diff --git a/src/nvidia/src/rmapi/channel_tests.rs b/src/nvidia/src/rmapi/channel_tests.rs
+index 8f1c268..72f666e 100644
+--- a/src/nvidia/src/rmapi/channel_tests.rs
++++ b/src/nvidia/src/rmapi/channel_tests.rs
+@@ -3668,3 +3668,37 @@ fn compare_original_channel() {
+          rmapi-implementation-notes.md 11.8"
+     );
+ }
++
++#[test]
++fn legacy_heap_alloc_size_and_free() {
++    let mut world = World::new();
++    let who = world.who;
++    let mut args = [0u8; 0xb8];
++    put(&mut args, 0, world.client);
++    put(&mut args, 4, DEVICE);
++    put(&mut args, 8, 2);
++    put(&mut args, 0x28, world.client);
++    put(&mut args, 0x38, 0x0a00_0000);
++    put(&mut args, 0x58, 4096);
++    for (flags, requested) in [(0x8000, 0xdeadbeef), (0xc000, 0x12345)] {
++        put(&mut args, 0x34, flags);
++        put(&mut args, 0x2c, requested);
++        let (rc, allocated, _) =
++            world.call(&who, escape::RM_VID_HEAP_CONTROL, true, &args, &[], &mut []);
++        assert_eq!((rc, word(&allocated, 0x14)), (0, 0));
++        let handle = word(&allocated, 0x2c);
++        assert_eq!(handle == requested, flags & 0x4000 != 0);
++        assert!(world.node.classes.memory.find(world.client, handle).is_some());
++        assert_eq!(word(&allocated, 0x48), 256);
++        assert_eq!(word(&allocated, 0x38), 0x0a80_0000);
++        assert_eq!(word(&allocated, 0x90), 9);
++        assert_eq!(word(&allocated, 0x70), 4095);
++        let mut release = allocated;
++        put(&mut release, 8, 3);
++        put(&mut release, 0x30, 1);
++        let (rc, freed, _) =
++            world.call(&who, escape::RM_VID_HEAP_CONTROL, true, &release, &[], &mut []);
++        assert_eq!((rc, word(&freed, 0x14)), (0, 0));
++        assert!(world.node.classes.memory.find(world.client, handle).is_none());
++    }
++}
+diff --git a/src/nvidia/src/rmapi/node.rs b/src/nvidia/src/rmapi/node.rs
+index 2f25a5f..e6215f0 100644
+--- a/src/nvidia/src/rmapi/node.rs
++++ b/src/nvidia/src/rmapi/node.rs
+@@ -912,6 +912,71 @@ impl<const C: usize, const R: usize, A: RmAlloc> ControlNode<C, R, A> {
+         status::OK
+     }
+ 
++    /// Translate NVOS32 AllocSize to NV_MEMORY_ALLOCATION_PARAMS, as in
++    /// NVIDIA's rmapi_deprecated_vidheapctrl.c. The RM server owns the handle
++    /// and the backing allocation, just as for a direct RM_ALLOC.
++    #[inline(never)]
++    fn heap_alloc_size(
++        &mut self,
++        os: &mut dyn OsMemory,
++        engine: &mut dyn Engine,
++        caller: &Caller,
++        top: &mut [u8],
++    ) -> NvStatus {
++        let flags = word(top, 0x34);
++        let attr = word(top, 0x38);
++        let attr2 = word(top, 0x90);
++        let class = if flags & memory::FLAG_VIRTUAL != 0 {
++            memory::CLASS_VIRTUAL
++        } else if attr2 & (1 << 24) != 0 {
++            0x42 // NV_MEMORY_EXTENDED_USER
++        } else if (attr >> 25) & 3 == 0 {
++            memory::CLASS_VIDEO
++        } else {
++            memory::CLASS_SYSTEM
++        };
++        let mut block = [0u8; memory::PARAMS];
++        block[0..4].copy_from_slice(&top[0x28..0x2c]); // owner
++        block[4..12].copy_from_slice(&top[0x30..0x38]); // type, flags
++        block[12..20].copy_from_slice(&top[0x4c..0x54]); // width, height
++        set_word(&mut block, 24, attr);
++        set_word(&mut block, 28, attr2);
++        block[32..44].copy_from_slice(&top[0x3c..0x48]); // format, coverage
++        if flags & memory::FLAG_USE_BEGIN_END != 0 {
++            block[48..64].copy_from_slice(&top[0x80..0x90]);
++        }
++        block[64..104].copy_from_slice(&top[0x58..0x80]); // size through address
++        set_word(&mut block, 104, word(top, 0x94)); // ctagOffset
++        set_word(&mut block, 108, word(top, 12)); // hVASpace
++        set_word(&mut block, 120, word(top, 0x98)); // numaNode
++
++        let mut req = Alloc {
++            root: word(top, 0),
++            parent: word(top, 4),
++            new: if flags & 0x4000 != 0 { word(top, 0x2c) } else { 0 },
++            class,
++            flags: 0,
++        };
++        let mut bound = Bound {
++            classes: &mut self.classes,
++            gpus: &mut self.gpus,
++            os,
++            engine,
++            nested: &mut [],
++        };
++        let result = self.server.alloc(caller, &mut req, true, &mut block, &mut bound);
++        top[0x18..0x28].fill(0); // total, free
++        set_word(top, 0x2c, req.new);
++        set_word(top, 0x48, 256); // partitionStride
++        top[0x38..0x3c].copy_from_slice(&block[24..28]);
++        top[0x90..0x94].copy_from_slice(&block[28..32]);
++        top[0x3c..0x48].copy_from_slice(&block[32..44]);
++        top[0x58..0x60].copy_from_slice(&block[64..72]);
++        top[0x68..0x80].copy_from_slice(&block[80..104]);
++        top[0x94..0x98].copy_from_slice(&block[104..108]);
++        result
++    }
++
+     /// `NV_ESC_RM_ALLOC_MEMORY` (`_nv000636rm` -> `_nv000736rm` -> `_nv015905rm` +
+     /// `_nv054155rm`, NVOS02_PARAMETERS_WITH_FD, 56 bytes) for `0x3e` (system) or `0x40`
+     /// (video) memory: converts NVOS02 into `NV_MEMORY_ALLOCATION_PARAMS`, allocates, and
+@@ -1366,9 +1431,12 @@ impl<const C: usize, const R: usize, A: RmAlloc> ControlNode<C, R, A> {
+                     status::INVALID_CLIENT
+                 } else {
+                     match func {
+-                        // NVOS32_FUNCTION_FREE (3): hMemory at +0x24.
++                        _ if i16::from_le_bytes([top[16], top[17]]) > 0 => status::NOT_SUPPORTED,
++                        2 => self.heap_alloc_size(os, engine, caller, top),
++                        3 if word(top, 0x30) & 1 == 0 => status::INVALID_ARGUMENT,
++                        // NVOS32_FUNCTION_FREE (3): data.Free.hMemory.
+                         3 => {
+-                            let h_mem = word(top, 0x24);
++                            let h_mem = word(top, 0x2c);
+                             let mut bound = Bound {
+                                 classes: &mut self.classes,
+                                 gpus: &mut self.gpus,

@@ -1,0 +1,155 @@
+Последний общий журнал: /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/nvdiag-latest.log
+Ядро: 7.3.6-3-cachyos
+GPU 0000:04:00.0: nvidia
+GPU 0000:09:00.0: nvidia
+
+=== DRM/KMS, EGL/GBM, OpenGL и KDE (stock) ===
+card2-DP-1 disconnected modes=0
+card2-DP-2 disconnected modes=0
+card2-HDMI-A-1 connected modes=21
+card2-HDMI-A-2 disconnected modes=0
+atomic KMS: connectors=4 CRTCs=4 planes=12
+GBM=nvidia EGL=NVIDIA GL_RENDERER=NVIDIA GeForce RTX 3070/PCIe/SSE2
+OpenGL readback PASS
+RTX 3070: KMS enumeration=0, EGL/GBM/OpenGL=0
+2 1000 puregothory seat0 950 user    tty2 no -
+3 1000 puregothory -     957 manager -    no -
+1035 /usr/bin/kwin_wayland --wayland-fd 7 --socket wayland-1 --xwayland-fd 8 --xwayland-fd 9 --xwayland-display :0 --xwayland-initfd 11 --xwayland-init-display :1 --xwayland-xauthority /run/user/1000/xauth_SkUFhP --xwayland
+
+=== CUDA и P2P (stock) ===
+Log: /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/compute-stock-IiO4dxWB.log
+04:00.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 SXM2 16GB] [10de:1db1] (rev a1)
+	Subsystem: NVIDIA Corporation Device [10de:1212]
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia_drm, nvidia
+09:00.0 VGA compatible controller [0300]: NVIDIA Corporation GA104 [GeForce RTX 3070 Lite Hash Rate] [10de:2488] (rev a1)
+	Subsystem: Gigabyte Technology Co., Ltd Device [1458:404e]
+	Kernel driver in use: nvidia
+	Kernel modules: nouveau, nvidia_drm, nvidia
+CUDA library: libcuda.so.1
+cuCtxEnablePeerAccess 0000:09:00.0->0000:04:00.0
+cuCtxEnablePeerAccess 0000:04:00.0->0000:09:00.0
+{
+  "kernel": "7.3.6-3-cachyos",
+  "bytes_per_direction": 16777216,
+  "rounds": 5,
+  "devices": [
+    {
+      "bdf": "0000:09:00.0",
+      "name": "NVIDIA GeForce RTX 3070",
+      "owner": "nvidia"
+    },
+    {
+      "bdf": "0000:04:00.0",
+      "name": "Tesla V100-SXM2-16GB",
+      "owner": "nvidia"
+    }
+  ],
+  "peer_caps": {
+    "0000:09:00.0->0000:04:00.0": false,
+    "0000:04:00.0->0000:09:00.0": false
+  },
+  "peer_attributes": {
+    "0000:09:00.0->0000:04:00.0": {
+      "performance_rank": {
+        "status": 0,
+        "value": 0
+      },
+      "access_supported": {
+        "status": 0,
+        "value": 0
+      },
+      "native_atomics_supported": {
+        "status": 0,
+        "value": 0
+      },
+      "enable": {
+        "status": 217,
+        "name": "CUDA_ERROR_PEER_ACCESS_UNSUPPORTED"
+      }
+    },
+    "0000:04:00.0->0000:09:00.0": {
+      "performance_rank": {
+        "status": 0,
+        "value": 0
+      },
+      "access_supported": {
+        "status": 0,
+        "value": 0
+      },
+      "native_atomics_supported": {
+        "status": 0,
+        "value": 0
+      },
+      "enable": {
+        "status": 217,
+        "name": "CUDA_ERROR_PEER_ACCESS_UNSUPPORTED"
+      }
+    }
+  },
+  "measurements": {
+    "local:0000:09:00.0": {
+      "median_GB_s": 76.047,
+      "times_ms": [
+        0.228,
+        0.221,
+        0.214,
+        0.216,
+        0.225
+      ],
+      "verified_bytes": 100663296
+    },
+    "local:0000:04:00.0": {
+      "median_GB_s": 174.356,
+      "times_ms": [
+        0.099,
+        0.096,
+        0.101,
+        0.095,
+        0.09
+      ],
+      "verified_bytes": 100663296
+    },
+    "pageable_host:0000:09:00.0->0000:04:00.0": {
+      "median_GB_s": 2.563,
+      "times_ms": [
+        6.56,
+        6.545,
+        6.528,
+        6.546,
+        6.534
+      ],
+      "verified_bytes": 100663296
+    },
+    "pageable_host:0000:04:00.0->0000:09:00.0": {
+      "median_GB_s": 2.587,
+      "times_ms": [
+        6.497,
+        6.645,
+        6.414,
+        6.486,
+        6.408
+      ],
+      "verified_bytes": 100663296
+    }
+  },
+  "mode": "stock",
+  "bidirectional_p2p_passed": false
+}
+
+=== Vulkan offscreen (stock) ===
+Log: /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/vulkan-stock-DcT8QTgu.log
+VkInstance OK
+Device Tesla V100-SXM2-16GB 0000:04:00.0 PCI ID 10de:1db1
+Device NVIDIA GeForce RTX 3070 0000:09:00.0 PCI ID 10de:2488
+VkDevice and graphics queue 0 OK
+Graphics pipeline OK
+Readback: red=1152 blue=2944 other=0 center=255,0,0,255 PASS
+RTX 3070 NVENC PASS
+RTX 3070 NVDEC pixel check PASS
+UVM managed page GPU 0000:04:00.0
+0000:04:00.0 UVM managed page PASS
+UVM managed page GPU 0000:09:00.0
+0000:09:00.0 UVM managed page PASS
+
+Коды завершения: CUDA/P2P=0, Vulkan=0, Display=0, NVENC/NVDEC=0, UVM=0

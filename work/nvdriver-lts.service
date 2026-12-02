@@ -1,0 +1,8 @@
+[Unit]
+Description=Load nvdriver for the dedicated CachyOS LTS entry
+ConditionKernelCommandLine=nvdriver_lts_test=1
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/lib/nvdriver-lts/load
+RemainAfterExit=yes
