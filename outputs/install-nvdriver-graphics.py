@@ -30,7 +30,7 @@ StandardOutput=journal+console
 StandardError=journal+console
 """
 files = {
-    'nvidia_rs.ko': (here/'nvidia_rs-lts-classlist.ko', '25087e5ca5f18bc275d9a38e71ab1507f657474c41fae038ead449fd5011d45e'),
+    'nvidia_rs.ko': (here/'nvidia_rs-lts-engines.ko', 'be67dc9f243e8f6671dd37d51a61d5873092ae761e256eb597c77150ef1082ba'),
     'nvidia_rs_modeset_bridge.ko': (here/'nvidia_rs_modeset_bridge-lts.ko', '3dd6ea9ab375353e8c4a83a5e8dd07ae80b7882d3eb81666268890e640933b74'),
     'nvidia_rs_uvm_bridge.ko': (work/'nvdriver/kernel-open/uvm_bridge/nvidia_rs_uvm_bridge.ko', '8c7e0a658a372d485f04b6e53a5fef27762aad579d2822e891b3ce554791ebc6'),
     'kms-probe': (work/'nvdriver-offscreen/kms-probe','cb3578dccb479665d1a1651a07fdeb2bea7dcb05c8c86e20675cd9bf770ebf89'),
@@ -38,7 +38,7 @@ files = {
     'vulkan-probe': (work/'nvdriver-offscreen/probe', '2d933686cf7622381d860ce333c361fbc34f8343419b0b25dd084c9619ab1afc'),
     'vert.spv': (work/'nvdriver-offscreen/vert.spv', 'c4ea361517f7f354d27dc56b0c2c8fbcb5d4f090857c550350a68945f55e500b'),
     'frag.spv': (work/'nvdriver-offscreen/frag.spv', '0864b7239f064010f2c495b174bf1fe49762bc582738ff37349350b3447a30ee'),
-    'rmapi-trace.so': (work/'nvdriver-offscreen/rmapi-trace.so', 'c75a0265acdcf9c5d8c87afd5b99b01c8ebe8ddfa87304cfe8a228b482f8017c'),
+    'rmapi-trace.so': (work/'nvdriver-offscreen/rmapi-trace.so', 'aea2a541b421cb19a9d5f58bfee806659626e00e9db6a9eb9aa541d73cfde2c4'),
     'start': (here/'start-nvdriver-graphics.sh','681da754b3ee59d396becc48f9c8e5f39c682f956be69143d5ed047b43ba65ef'),
 }
 

@@ -119,10 +119,11 @@ int trace_ioctl(int fd, unsigned long request, uintptr_t argument)
                 fputc('\n', stderr);
             }
         }
-        if (control && before[2] == 0x20801823 && before[6] == 420) {
-            uint32_t d[105];
-            if (sample((void *)(uintptr_t)heap_u64(before, 4), d, 105) && d[0] <= 52) {
-                fprintf(stderr, "BUS_INFO object=%#x count=%u", before[1], d[0]);
+        if (control && ((before[2] == 0x20801823 && before[6] == 420) ||
+                        (before[2] == 0x20800102 && before[6] == 564))) {
+            uint32_t d[141];
+            if (sample((void *)(uintptr_t)heap_u64(before, 4), d, before[6] / 4) && d[0] <= (before[6] - 4) / 8) {
+                fprintf(stderr, "%s object=%#x count=%u", before[2] == 0x20800102 ? "GPU_INFO" : "BUS_INFO", before[1], d[0]);
                 for (unsigned i = 0; i < d[0]; ++i)
                     fprintf(stderr, " %#x=%#x", d[1+2*i], d[2+2*i]);
                 fputc('\n', stderr);

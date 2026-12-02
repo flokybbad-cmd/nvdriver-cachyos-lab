@@ -1,0 +1,1406 @@
+Log: /home/puregothory/Documents/Codex/2026-12-02/referenced-chatgpt-conversation-this-is-an/outputs/vulkan-stock-haOCEz2C.log
+RM fd=4 escape=0xd2 size=72 rc=0 errno=0
+RM fd=4 escape=0xd6 size=8 rc=0 errno=0
+RM fd=4 escape=0xc8 size=2304 rc=0 errno=0
+RM fd=4 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x214 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x288 status=0 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x400 gpu1=0xffffffff
+RM fd=4 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=6 escape=0xc9 size=4 rc=0 errno=0
+RM fd=6 escape=0xd7 size=560 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xfade0001 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=7 escape=0xc9 size=4 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xfade0002 size=16 first=0x140,0,0xa1,0
+RM fd=4 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xfade0002 size=132 first=0,0x6c736554,0x31562061,0x532d3030
+RM fd=4 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008a handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00000 out_attr=0xa800000 out_attr2=0x9 out_format=0 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=8 escape=0xd4 size=128 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x215 status=0 rc=0 errno=0
+RM params cmd=0x215 gpu0=0x900 gpu1=0xffffffff
+RM fd=4 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=10 escape=0xc9 size=4 rc=0 errno=0
+RM fd=10 escape=0xd7 size=560 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xfade0004 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=11 escape=0xc9 size=4 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xfade0005 size=16 first=0x170,0x4,0xa1,0x1
+RM fd=4 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xfade0005 size=132 first=0,0x4449564e,0x47204149,0x726f4665
+RM fd=4 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008a handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00001 out_attr=0xa800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=12 escape=0xd4 size=128 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0xd2 size=72 rc=0 errno=0
+RM fd=13 escape=0xd6 size=8 rc=0 errno=0
+RM fd=13 escape=0xc8 size=2304 rc=0 errno=0
+RM fd=13 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x204 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x301 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x288 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=15 escape=0xc9 size=4 rc=0 errno=0
+RM fd=15 escape=0xd7 size=560 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xbeef0003 flags=0x100c size=0x10000000000 start=0 limit=0 mode=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=16 escape=0xc9 size=4 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbeef0004 count=1 0x3b=0
+RM fd=15 escape=0x27 size=56 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbeef0004 0x20=0xfffe80 0x36=0
+RM fd=15 escape=0x27 size=56 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc361 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x80180d status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801806 status=0 rc=0 errno=0
+RM VA_CAPS device=0xbeef0003 space=0 bits=49 big=65536 base=0x100000 mask=0x211000
+RM fd=13 escape=0x2a cmd=0x801301 status=0 rc=0 errno=0
+RM cap-table cmd=0x801301 object=0xbeef0003 bytes=0b0112
+RM fd=13 escape=0x2a cmd=0x801701 status=0 rc=0 errno=0
+RM cap-table cmd=0x801701 object=0xbeef0003 bytes=0620
+RM fd=13 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801102 status=0 rc=0 errno=0
+RM cap-table cmd=0x801102 object=0xbeef0003 bytes=b02e000000000001000000100108001010008000048000
+RM fd=13 escape=0x2a cmd=0x801104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbeef0004 count=6 0x2=0 0xb=0x5 0xd=0x20000000 0x32=0 0xc=0x5 0=0x3
+RM fd=13 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbeef0004 0xb=0x1000 0x18=0 0x36=0 0x24=0 0x1b=0x600000 0x7=0x1000000
+RM fd=13 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbeef0004 0x4=0x10
+RM fd=13 escape=0x2a cmd=0x20801315 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801352 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbeef0004 count=1 0x45=0
+RM fd=13 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x2080012f status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801206 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x2080121b status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xbeef0004 size=16 first=0x140,0,0xa1,0
+RM fd=13 escape=0x2a cmd=0x20808159 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbeef0004 count=1 0x2a=0
+RM fd=13 escape=0x2a cmd=0x20801320 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x102 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xde status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x9096 status=0 rc=0 errno=0
+RM fd=15 escape=0x27 size=56 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0x80110 attr=0 attr2=0 format=0 size=65536 align=65536 offset=0xffffff0000 range=0..0 out_handle=0xcaf00000 out_attr=0x16000000 out_attr2=0x5 out_format=0 out_size=65536 out_align=65536 out_offset=0xffffff0000 out_limit=0xffff
+RM fd=13 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xbeef0004 size=132 first=0,0x6c736554,0x31562061,0x532d3030
+RM fd=13 escape=0x2a cmd=0x275 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x2081 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20810107 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20803d07 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00001 out_attr=0xa800000 out_attr2=0x9 out_format=0 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=18 escape=0xd4 size=128 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=20 escape=0xc9 size=4 rc=0 errno=0
+RM fd=20 escape=0xd7 size=560 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xbeee0003 flags=0x100c size=0x10000000000 start=0 limit=0 mode=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=21 escape=0xc9 size=4 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x73 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbeee0004 count=1 0x3b=0
+RM fd=20 escape=0x27 size=56 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbeee0004 0x20=0x7b17c0 0x36=0
+RM fd=20 escape=0x27 size=56 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc361 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x80180d status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801806 status=0 rc=0 errno=0
+RM VA_CAPS device=0xbeee0003 space=0 bits=49 big=65536 base=0x100000 mask=0x20211000
+RM fd=13 escape=0x2a cmd=0x801301 status=0 rc=0 errno=0
+RM cap-table cmd=0x801301 object=0xbeee0003 bytes=0b811a
+RM fd=13 escape=0x2a cmd=0x801701 status=0 rc=0 errno=0
+RM cap-table cmd=0x801701 object=0xbeee0003 bytes=8620
+RM fd=13 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801102 status=0 rc=0 errno=0
+RM cap-table cmd=0x801102 object=0xbeee0003 bytes=b06200000000000100000010010800101000000004c005
+RM fd=13 escape=0x2a cmd=0x801104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbeee0004 count=6 0x2=0 0xb=0x5 0xd=0x20000000 0x32=0 0xc=0x5 0=0x3
+RM fd=13 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbeee0004 0xb=0x100 0x18=0 0x36=0 0x24=0 0x1b=0x400000 0x7=0x800000
+RM fd=13 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbeee0004 0x4=0x4
+RM fd=13 escape=0x2a cmd=0x20801315 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801352 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbeee0004 count=1 0x45=0
+RM fd=13 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x2080012f status=0x56 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801206 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x2080121b status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xbeee0004 size=16 first=0x170,0x4,0xa1,0x1
+RM fd=13 escape=0x2a cmd=0x20808159 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbeee0004 count=1 0x2a=0
+RM fd=13 escape=0x2a cmd=0x20801320 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xde status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x9096 status=0 rc=0 errno=0
+RM fd=20 escape=0x27 size=56 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x90f1 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0x80110 attr=0 attr2=0 format=0 size=65536 align=65536 offset=0xffffff0000 range=0..0 out_handle=0xcaf00002 out_attr=0x16000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0xffffff0000 out_limit=0xffff
+RM fd=13 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xbeee0004 size=132 first=0,0x4449564e,0x47204149,0x726f4665
+RM fd=13 escape=0x2a cmd=0x275 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x2081 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20810107 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20803d07 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x205 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0x8000 attr=0xa000000 attr2=0 format=0 size=4096 align=0 offset=0 range=0..0 out_handle=0xcaf00003 out_attr=0xa800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=22 escape=0xd4 size=128 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x3d05 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=24 escape=0xc9 size=4 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xbfef0300 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=4 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=26 escape=0xc9 size=4 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbfef0301 count=1 0x3b=0
+RM fd=4 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0xa083 status=0 rc=0 errno=0
+RM fd=4 escape=0x34 size=28 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x80180d status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x801806 status=0 rc=0 errno=0
+RM VA_CAPS device=0xbfef0300 space=0 bits=49 big=65536 base=0x100000 mask=0x211000
+RM fd=4 escape=0x2a cmd=0x801301 status=0 rc=0 errno=0
+RM cap-table cmd=0x801301 object=0xbfef0300 bytes=0b0112
+RM fd=4 escape=0x2a cmd=0x801701 status=0 rc=0 errno=0
+RM cap-table cmd=0x801701 object=0xbfef0300 bytes=0620
+RM fd=4 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x801102 status=0 rc=0 errno=0
+RM cap-table cmd=0x801102 object=0xbfef0300 bytes=b02e000000000001000000100108001010008000048000
+RM fd=4 escape=0x2a cmd=0x801104 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbfef0301 count=6 0x2=0 0xb=0x5 0xd=0x20000000 0x32=0 0xc=0x5 0=0x3
+RM fd=4 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfef0301 0xb=0x1000 0x18=0 0x36=0 0x24=0 0x1b=0x600000 0x7=0x1000000
+RM fd=4 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfef0301 0x4=0x10
+RM fd=4 escape=0x2a cmd=0x20801315 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801352 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbfef0301 count=1 0x45=0
+RM fd=4 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x2080012f status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801206 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x2080121b status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xbfef0301 size=16 first=0x140,0,0xa1,0
+RM fd=4 escape=0x2a cmd=0x20801320 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800403 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=27 escape=0xc9 size=4 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x80 status=0 rc=0 errno=0
+RM DEVICE handle=0xbfee0300 flags=0x4 size=0 start=0 limit=0 mode=0
+RM fd=4 escape=0x2a cmd=0x800280 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x202 status=0 rc=0 errno=0
+RM fd=29 escape=0xc9 size=4 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x2080 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbfee0301 count=1 0x3b=0
+RM fd=4 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x73 status=0 rc=0 errno=0
+RM fd=4 escape=0x34 size=28 rc=0 errno=0
+RM fd=4 escape=0x2b class=0x70 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x80180d status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x801806 status=0 rc=0 errno=0
+RM VA_CAPS device=0xbfee0300 space=0 bits=49 big=65536 base=0x100000 mask=0x20211000
+RM fd=4 escape=0x2a cmd=0x801301 status=0 rc=0 errno=0
+RM cap-table cmd=0x801301 object=0xbfee0300 bytes=0b811a
+RM fd=4 escape=0x2a cmd=0x801701 status=0 rc=0 errno=0
+RM cap-table cmd=0x801701 object=0xbfee0300 bytes=8620
+RM fd=4 escape=0x2a cmd=0x800289 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x801102 status=0 rc=0 errno=0
+RM cap-table cmd=0x801102 object=0xbfee0300 bytes=b06200000000000100000010010800101000000004c005
+RM fd=4 escape=0x2a cmd=0x801104 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbfee0301 count=6 0x2=0 0xb=0x5 0xd=0x20000000 0x32=0 0xc=0x5 0=0x3
+RM fd=4 escape=0x2a cmd=0x20801801 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfee0301 0xb=0x100 0x18=0 0x36=0 0x24=0 0x1b=0x400000 0x7=0x800000
+RM fd=4 escape=0x2a cmd=0x20801301 status=0 rc=0 errno=0
+FB_INFO object=0xbfee0301 0x4=0x4
+RM fd=4 escape=0x2a cmd=0x20801315 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801352 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800102 status=0 rc=0 errno=0
+GPU_INFO object=0xbfee0301 count=1 0x45=0
+RM fd=4 escape=0x2a cmd=0x20800142 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x2080012f status=0x56 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800119 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801201 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801206 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x2080121b status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20801701 status=0 rc=0 errno=0
+RM reply cmd=0x20801701 object=0xbfee0301 size=16 first=0x170,0x4,0xa1,0x1
+RM fd=4 escape=0x2a cmd=0x20801320 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x730101 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x730101 status=0 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800403 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbeef0004 count=1 0x2=0
+RM fd=13 escape=0x2a cmd=0x20800123 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801c02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801b01 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xbeef0004 size=132 first=0,0x6c736554,0x31562061,0x532d3030
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x21b status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801823 status=0 rc=0 errno=0
+BUS_INFO object=0xbeee0004 count=1 0x2=0
+RM fd=13 escape=0x2a cmd=0x20800123 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801c02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801b01 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x800292 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800110 status=0 rc=0 errno=0
+RM reply cmd=0x20800110 object=0xbeee0004 size=132 first=0,0x4449564e,0x47204149,0x726f4665
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x21b status=0 rc=0 errno=0
+VkInstance OK
+Device Tesla V100-SXM2-16GB 0000:04:00.0 PCI ID 10de:1db1
+Device NVIDIA GeForce RTX 3070 0000:09:00.0 PCI ID 10de:2488
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x2080200a status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x1 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=131072 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x1 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0 out_limit=0x1ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=131072 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00005 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0x4000000 out_limit=0x1ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x2 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=262144 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x2 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0 out_limit=0x3ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00006 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0x4020000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x3 type=0 flags=0x1400d attr=0 attr2=0x4 format=0 size=524288 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x3 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=0 out_offset=0xb450000 out_limit=0x7ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x5e size=40 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0100 attr=0x11000000 attr2=0x5 format=0 size=524288 align=512 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00007 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=512 out_offset=0x4060000 out_limit=0x7ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800147 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x4 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=131072 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x4 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0 out_limit=0x1ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=131072 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00008 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0x40e0000 out_limit=0x1ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x5 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=262144 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x5 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0 out_limit=0x3ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00009 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0x4100000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x6 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=131072 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x6 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0 out_limit=0x1ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=131072 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0000a out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0x4140000 out_limit=0x1ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x7 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=262144 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x7 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0 out_limit=0x3ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0000b out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0x4160000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x8 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=4096 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x8 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0000c out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0x41a0000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x54 size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x9 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=4096 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x9 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0000d out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0x41b0000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xda status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x9067 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0103 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0002 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f010a status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800147 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0103 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0002 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f010a status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0103 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0002 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f010a status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0xb type=0 flags=0x400d attr=0x42800000 attr2=0x8 format=0 size=16384 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0xb out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=16384 out_align=0 out_offset=0 out_limit=0x3fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=16384 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00016 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=16384 out_align=0 out_offset=0x41c0000 out_limit=0x3fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0xc type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=8192 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0xc out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=8192 out_align=0 out_offset=0 out_limit=0x1fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=8192 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00017 out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=8192 out_align=0 out_offset=0x41d0000 out_limit=0x1fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0xd type=0 flags=0x400d attr=0x800000 attr2=0x4 format=0 size=4096 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0xd out_attr=0x10800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x70c0000 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x5e size=40 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x10800000 attr2=0x5 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00018 out_attr=0x16800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x41e0000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0xe type=0 flags=0x400d attr=0x22000000 attr2=0x8 format=0 size=74112 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0xe out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=77824 out_align=0 out_offset=0 out_limit=0x12fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=77824 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00019 out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=77824 out_align=0 out_offset=0x41f0000 out_limit=0x12fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0xf type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=524288 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0xf out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=524288 out_align=0 out_offset=0 out_limit=0x7ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=524288 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0001a out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=524288 out_align=0 out_offset=0x4210000 out_limit=0x7ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x902d status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xa140 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc797 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801707 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x10 type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=986112 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x10 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0xcc00000 out_limit=0xfffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=1048576 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0001b out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0x4290000 out_limit=0xfffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801208 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801210 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x11 type=0 flags=0x400d attr=0x42000000 attr2=0x4 format=0 size=1048576 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x11 out_attr=0x4a800000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0 out_limit=0xfffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x5 format=0 size=1048576 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0001c out_attr=0x56800000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0x4390000 out_limit=0xfffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x12 type=0 flags=0x400d attr=0x42800000 attr2=0x4 format=0 size=16384 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x12 out_attr=0x4a800000 out_attr2=0x5 out_format=0x6 out_size=16384 out_align=0 out_offset=0 out_limit=0x3fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x5 format=0 size=16384 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0001d out_attr=0x56800000 out_attr2=0x5 out_format=0x6 out_size=16384 out_align=0 out_offset=0x4490000 out_limit=0x3fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x13 type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=65536 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x13 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=0 out_offset=0x7100000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=65536 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0001e out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=0 out_offset=0x44a0000 out_limit=0xffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x14 type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=229376 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x14 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=262144 out_align=0 out_offset=0x94a0000 out_limit=0x3ffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0001f out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=262144 out_align=0 out_offset=0x44b0000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x15 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=16384 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x15 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=16384 out_align=0 out_offset=0 out_limit=0x3fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=16384 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00020 out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=16384 out_align=0 out_offset=0x44f0000 out_limit=0x3fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=34 escape=0xc9 size=4 rc=0 errno=0
+RM fd=34 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800301 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x17 type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=524288 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x17 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=0 out_offset=0xb600000 out_limit=0x7ffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=524288 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00021 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=0 out_offset=0x4500000 out_limit=0x7ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=35 escape=0xc9 size=4 rc=0 errno=0
+RM fd=35 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=36 escape=0xc9 size=4 rc=0 errno=0
+RM fd=36 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=37 escape=0xc9 size=4 rc=0 errno=0
+RM fd=37 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=38 escape=0xc9 size=4 rc=0 errno=0
+RM fd=38 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=39 escape=0xc9 size=4 rc=0 errno=0
+RM fd=39 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x1d type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=524288 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x1d out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=524288 out_align=0 out_offset=0 out_limit=0x7ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=524288 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00022 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=524288 out_align=0 out_offset=0x4580000 out_limit=0x7ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=40 escape=0xc9 size=4 rc=0 errno=0
+RM fd=40 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=41 escape=0xc9 size=4 rc=0 errno=0
+RM fd=41 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x2080200a status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800147 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x20 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=131072 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x20 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0 out_limit=0x1ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=131072 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00023 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0x4600000 out_limit=0x1ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x21 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=262144 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x21 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0 out_limit=0x3ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00024 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0x4620000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x22 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=4096 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x22 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00025 out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0x4660000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x54 size=56 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800147 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0103 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0002 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f010a status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x23 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=8192 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x23 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=8192 out_align=0 out_offset=0 out_limit=0x1fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=8192 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0002a out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=8192 out_align=0 out_offset=0x4670000 out_limit=0x1fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x24 type=0 flags=0x400d attr=0x800000 attr2=0x4 format=0 size=4096 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x24 out_attr=0x10800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x7630000 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x5e size=40 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x10800000 attr2=0x5 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0002b out_attr=0x16800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x4680000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x25 type=0 flags=0x400d attr=0x22000000 attr2=0x8 format=0 size=74112 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x25 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=77824 out_align=0 out_offset=0 out_limit=0x12fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=77824 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0002c out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=77824 out_align=0 out_offset=0x4690000 out_limit=0x12fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801210 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x26 type=0 flags=0x400d attr=0x42000000 attr2=0x4 format=0 size=1048576 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x26 out_attr=0x4a800000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0 out_limit=0xfffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x5 format=0 size=1048576 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0002d out_attr=0x56800000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0x46b0000 out_limit=0xfffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x27 type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=65536 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x27 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=0 out_offset=0x7640000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=65536 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0002e out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=0 out_offset=0x47b0000 out_limit=0xffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x28 type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=524288 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x28 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=0 out_offset=0xb6b0000 out_limit=0x7ffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=524288 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0002f out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=0 out_offset=0x47c0000 out_limit=0x7ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x29 type=0 flags=0xc00d attr=0x800000 attr2=0x4 format=0 size=8704 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x29 out_attr=0x10800000 out_attr2=0x5 out_format=0x6 out_size=12288 out_align=0 out_offset=0x76b0000 out_limit=0x2fff
+RM fd=13 escape=0x2a cmd=0x2080a0d1 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x10800000 attr2=0x5 format=0 size=12288 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00030 out_attr=0x16800000 out_attr2=0x5 out_format=0x6 out_size=12288 out_align=0 out_offset=0x4840000 out_limit=0x2fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x2a type=0 flags=0xc00d attr=0x800000 attr2=0x4 format=0 size=2800 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x2a out_attr=0x10800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x76f0000 out_limit=0xfff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x10800000 attr2=0x5 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00031 out_attr=0x16800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x4850000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x2b type=0 flags=0x40ac10d attr=0x9000000 attr2=0x4 format=0 size=33554432 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0x2b out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=33554432 out_align=65536 out_offset=0xdffe000000 out_limit=0x1ffffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x2c type=0 flags=0x1c10d attr=0x1000000 attr2=0x4 format=0 size=65536 align=65536 offset=0 range=0..0xffffffffffffffff out_handle=0x2c out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0x7750000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0100 attr=0x11000000 attr2=0x5 format=0 size=65536 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00032 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0x4860000 out_limit=0xffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x2d type=0 flags=0x40ac10d attr=0x1000000 attr2=0x4 format=0 size=131072 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0x2d out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=131072 out_align=65536 out_offset=0xdffdfe0000 out_limit=0x1ffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x2e type=0 flags=0x1c10d attr=0x1000000 attr2=0x4 format=0 size=65536 align=65536 offset=0 range=0..0xffffffffffffffff out_handle=0x2e out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0x7760000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0100 attr=0x11000000 attr2=0x5 format=0 size=65536 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00033 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0x4870000 out_limit=0xffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x2f type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=1130496 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x2f out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=1179648 out_align=0 out_offset=0xe6d0000 out_limit=0x11ffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=1179648 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00034 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=1179648 out_align=0 out_offset=0x4880000 out_limit=0x11ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=42 escape=0xc9 size=4 rc=0 errno=0
+RM fd=42 escape=0xce size=16 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xa06c status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x2080200a status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x31 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=131072 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x31 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0 out_limit=0x1ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=131072 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00036 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0x49a0000 out_limit=0x1ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x32 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=262144 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x32 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0 out_limit=0x3ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00037 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0x49c0000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x33 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=131072 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x33 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0 out_limit=0x1ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=131072 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00038 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=131072 out_align=0 out_offset=0x4a00000 out_limit=0x1ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x34 type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=262144 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x34 out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0 out_limit=0x3ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00039 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=262144 out_align=0 out_offset=0x4a20000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800147 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800170 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a02 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20802a03 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x35 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=4096 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x35 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0003a out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0x4a60000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x54 size=56 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x9067 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0103 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0002 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f010a status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x9067 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc56f status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0104 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xa06f0103 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0002 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f010a status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xc36f0108 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x36 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=8192 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x36 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=8192 out_align=0 out_offset=0 out_limit=0x1fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=8192 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0003b out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=8192 out_align=0 out_offset=0x4a70000 out_limit=0x1fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x37 type=0 flags=0x400d attr=0x800000 attr2=0x4 format=0 size=4096 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x37 out_attr=0x10800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x8bd0000 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x5e size=40 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x10800000 attr2=0x5 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0003c out_attr=0x16800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x4a80000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x38 type=0 flags=0x400d attr=0x22000000 attr2=0x8 format=0 size=74112 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x38 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=77824 out_align=0 out_offset=0 out_limit=0x12fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=77824 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0003d out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=77824 out_align=0 out_offset=0x4a90000 out_limit=0x12fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2b class=0x902d status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xa140 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc797 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7b5 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x801707 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x39 type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=986112 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x39 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0xcd00000 out_limit=0xfffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=1048576 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0003e out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0x4ab0000 out_limit=0xfffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801208 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20801210 status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x3a type=0 flags=0x400d attr=0x42000000 attr2=0x4 format=0 size=1048576 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x3a out_attr=0x4a800000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0 out_limit=0xfffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x5 format=0 size=1048576 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0003f out_attr=0x56800000 out_attr2=0x5 out_format=0x6 out_size=1048576 out_align=0 out_offset=0x4bb0000 out_limit=0xfffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x3b type=0 flags=0x400d attr=0x42800000 attr2=0x4 format=0 size=16384 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x3b out_attr=0x4a800000 out_attr2=0x5 out_format=0x6 out_size=16384 out_align=0 out_offset=0 out_limit=0x3fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x5 format=0 size=16384 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00040 out_attr=0x56800000 out_attr2=0x5 out_format=0x6 out_size=16384 out_align=0 out_offset=0x4cb0000 out_limit=0x3fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x3c type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=65536 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x3c out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=0 out_offset=0x8bf0000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=65536 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00041 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=0 out_offset=0x4cc0000 out_limit=0xffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x3d type=0 flags=0x400d attr=0x42000000 attr2=0x8 format=0 size=2097152 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x3d out_attr=0x4a800000 out_attr2=0x9 out_format=0x6 out_size=2097152 out_align=0 out_offset=0 out_limit=0x1fffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x9 format=0 size=2097152 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00042 out_attr=0x56800000 out_attr2=0x9 out_format=0x6 out_size=2097152 out_align=0 out_offset=0x4cd0000 out_limit=0x1fffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960106 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x90960107 status=0 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xc7c0 status=0 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x906f0101 status=0 rc=0 errno=0
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x3e type=0 flags=0xc00d attr=0 attr2=0x4 format=0 size=229376 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x3e out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=262144 out_align=0 out_offset=0x9610000 out_limit=0x3ffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x11000000 attr2=0x5 format=0 size=262144 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00043 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=262144 out_align=0 out_offset=0x4ed0000 out_limit=0x3ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x3f type=0 flags=0xc00d attr=0x800000 attr2=0x4 format=0 size=16 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x3f out_attr=0x10800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x9210000 out_limit=0xfff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x10800000 attr2=0x5 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00044 out_attr=0x16800000 out_attr2=0x5 out_format=0x6 out_size=4096 out_align=0 out_offset=0x4f10000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x41 type=0 flags=0x400d attr=0x22800000 attr2=0x8 format=0 size=4 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x41 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0 out_limit=0xfff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=4096 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00045 out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=4096 out_align=0 out_offset=0x4f20000 out_limit=0xfff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x2b class=0xfe status=0 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x42 type=0 flags=0x400d attr=0x22000000 attr2=0x8 format=0 size=524288 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x42 out_attr=0x2a800000 out_attr2=0x9 out_format=0x6 out_size=524288 out_align=0 out_offset=0 out_limit=0x7ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x9 format=0 size=524288 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00046 out_attr=0x36800000 out_attr2=0x9 out_format=0x6 out_size=524288 out_align=0 out_offset=0x4f30000 out_limit=0x7ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x43 type=0 flags=0x40ac10d attr=0x9000000 attr2=0x4 format=0 size=2147483648 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0x43 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=2147483648 out_align=65536 out_offset=0xdf7dfe0000 out_limit=0x7fffffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x44 type=0 flags=0x1c10d attr=0x1000000 attr2=0x4 format=0 size=65536 align=65536 offset=0 range=0..0xffffffffffffffff out_handle=0x44 out_attr=0x11000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0xcb30000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0100 attr=0x11000000 attr2=0x5 format=0 size=65536 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00047 out_attr=0x17000000 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0x4fb0000 out_limit=0xffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+VkDevice and graphics queue 0 OK
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x45 type=0 flags=0xc10d attr=0x1002000 attr2=0x4 format=0 size=65536 align=65536 offset=0 range=0..0xffffffffffffffff out_handle=0x45 out_attr=0x11001000 out_attr2=0x6 out_format=0x8 out_size=65536 out_align=65536 out_offset=0xcb40000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0100 attr=0x11001000 attr2=0x6 format=0 size=65536 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00048 out_attr=0x17001000 out_attr2=0x5 out_format=0x8 out_size=65536 out_align=65536 out_offset=0x4fc0000 out_limit=0xffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x46 type=0x2 flags=0x40ac10d attr=0x1022004 attr2=0x4 format=0 size=65536 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0x46 out_attr=0x17022004 out_attr2=0x5 out_format=0x8 out_size=65536 out_align=65536 out_offset=0xdf7dfd0000 out_limit=0xffff
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x47 type=0x2 flags=0x40ac10d attr=0x1020004 attr2=0x4 format=0 size=65536 align=65536 offset=0 range=0x4000000..0xdfffffffff out_handle=0x47 out_attr=0x17020004 out_attr2=0x5 out_format=0x6 out_size=65536 out_align=65536 out_offset=0xdf7dfc0000 out_limit=0xffff
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x48 type=0 flags=0x400d attr=0x22000000 attr2=0x4 format=0 size=524288 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x48 out_attr=0x2a800000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=0 out_offset=0 out_limit=0x7ffff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x2a800000 attr2=0x5 format=0 size=524288 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf00049 out_attr=0x36800000 out_attr2=0x5 out_format=0x6 out_size=524288 out_align=0 out_offset=0x4fd0000 out_limit=0x7ffff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+Graphics pipeline OK
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0x474c0000 handle=0x49 type=0 flags=0x400d attr=0x42000000 attr2=0x4 format=0 size=16384 align=0 offset=0 range=0..0xffffffffffffffff out_handle=0x49 out_attr=0x4a800000 out_attr2=0x5 out_format=0x6 out_size=16384 out_align=0 out_offset=0 out_limit=0x3fff
+RM fd=13 escape=0x2a cmd=0xd01 status=0 rc=0 errno=0
+RM fd=13 escape=0x4e size=56 rc=0 errno=0
+RM fd=13 escape=0x4a heap_func=2 status=0 rc=0 errno=0
+RM ALLOC_SIZE owner=0xc1d0008c handle=0 type=0 flags=0xa0000 attr=0x4a800000 attr2=0x5 format=0 size=16384 align=0 offset=0 range=0x4000000..0xdfffffffff out_handle=0xcaf0004a out_attr=0x56800000 out_attr2=0x5 out_format=0x6 out_size=16384 out_align=0 out_offset=0x5050000 out_limit=0x3fff
+RM fd=13 escape=0x57 size=64 rc=0 errno=0
+Readback: red=1152 blue=2944 other=0 center=255,0,0,255 PASS
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=34 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=35 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=36 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=37 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=38 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=39 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=40 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=41 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0006 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0x20800301 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=42 escape=0xcf size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0006 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0006 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0006 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0006 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x2a cmd=0xda0006 status=0 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x58 size=48 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x4f size=32 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=13 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x41 size=56 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800403 status=0 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x41 size=56 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x20800403 status=0 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x216 status=0 rc=0 errno=0
+RM params cmd=0x216 gpu0=0x400 gpu1=0xffffffff
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x29 size=16 rc=0 errno=0
+RM fd=4 escape=0x2a cmd=0x216 status=0 rc=0 errno=0
+RM params cmd=0x216 gpu0=0x900 gpu1=0xffffffff
+RM fd=4 escape=0x29 size=16 rc=0 errno=0

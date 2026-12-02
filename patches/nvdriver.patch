@@ -84,10 +84,10 @@ index e55cb50..4ca1784 100644
  {
      struct device *dev = dev_ptr;
 diff --git a/src/nvidia/kernel/ga10x.rs b/src/nvidia/kernel/ga10x.rs
-index c83b8b0..ce5b16e 100644
+index c83b8b0..5fdee82 100644
 --- a/src/nvidia/kernel/ga10x.rs
 +++ b/src/nvidia/kernel/ga10x.rs
-@@ -247,6 +247,29 @@ impl Ga10xGpu {
+@@ -247,6 +247,44 @@ impl Ga10xGpu {
          })
      }
  
@@ -112,6 +112,21 @@ index c83b8b0..ce5b16e 100644
 +        }
 +        let _ = fw::wr32(params, 0, count);
 +        0
++    }
++
++    /// NVKMS kernel handles belong to host RM; query the corresponding
++    /// firmware subdevice using the inline GET_ENGINES_V2 ABI.
++    #[inline(never)]
++    pub(crate) fn modeset_engines(&mut self, params: &mut [u8]) -> u32 {
++        const MAX_ENGINES: u32 = 84;
++        if params.len() != 4 + MAX_ENGINES as usize * 4 {
++            return 0x1f;
++        }
++        match self.rm_control(self.mem.info.client, self.mem.info.subdevice, 0x2080_0170, params) {
++            Ok(0) if !matches!(fw::rd32(params, 0), Ok(1..=MAX_ENGINES)) => 0x40,
++            Ok(status) => status,
++            Err(_) => 0x40,
++        }
 +    }
 +
      /// A control on GSP-RM's internal subdevice (the kernel side's own queries); RM errors as `EREMOTEIO`.
@@ -188,7 +203,7 @@ index 20cc176..11d222b 100644
                  }
              }
 diff --git a/src/nvidia/kernel/rmapi_node.rs b/src/nvidia/kernel/rmapi_node.rs
-index b22f75e..6541bb1 100644
+index b22f75e..3ee1826 100644
 --- a/src/nvidia/kernel/rmapi_node.rs
 +++ b/src/nvidia/kernel/rmapi_node.rs
 @@ -1795,12 +1795,20 @@ pub(crate) unsafe fn execute_kernel_rmapi_op(ops_cmd: *mut core::ffi::c_void) {
@@ -214,18 +229,23 @@ index b22f75e..6541bb1 100644
          let call = Call {
              caller: Caller {
                  owner: 0x4d4f_4445_5345_5400, // "MODESET\0"
-@@ -1848,6 +1856,17 @@ pub(crate) unsafe fn execute_kernel_rmapi_op(ops_cmd: *mut core::ffi::c_void) {
+@@ -1848,6 +1856,22 @@ pub(crate) unsafe fn execute_kernel_rmapi_op(ops_cmd: *mut core::ffi::c_void) {
              nested,
              &mut pending,
          );
 +        #[cfg(not(nv_rs_edu_guest))]
-+        if escape == 0x2a && top[8..12] == 0x0080_0201u32.to_le_bytes()
++        if escape == 0x2a && (top[8..12] == 0x0080_0201u32.to_le_bytes()
++            || top[8..12] == 0x2080_0170u32.to_le_bytes())
 +            && top[28..32] == 0x56u32.to_le_bytes()
 +        {
 +            if let Some(gpu) = (&*node).escape_target_gpu_id(escape, top, params)
 +                .and_then(crate::ga10x::get)
 +            {
-+                let status = gpu.modeset_class_list(params, nested);
++                let status = if top[8..12] == 0x0080_0201u32.to_le_bytes() {
++                    gpu.modeset_class_list(params, nested)
++                } else {
++                    gpu.modeset_engines(params)
++                };
 +                top[28..32].copy_from_slice(&status.to_le_bytes());
 +            }
 +        }
@@ -474,7 +494,7 @@ index 8f1c268..ac6ff70 100644
 +    }
 +}
 diff --git a/src/nvidia/src/rmapi/gpu.rs b/src/nvidia/src/rmapi/gpu.rs
-index 2781d70..f1f13ce 100644
+index 2781d70..99f27ba 100644
 --- a/src/nvidia/src/rmapi/gpu.rs
 +++ b/src/nvidia/src/rmapi/gpu.rs
 @@ -240,6 +240,7 @@ pub const CMD_GR_GPC_MASK: u32 = 0x2080_122a;
@@ -485,7 +505,16 @@ index 2781d70..f1f13ce 100644
  pub const CMD_FB_INFO_V2: u32 = 0x2080_1303;
  pub const CMD_FB_GET_GPU_CACHE_INFO: u32 = 0x2080_1315;
  pub const CMD_FB_SET_MEMSYS_8C49: u32 = 0x2080_1341;
-@@ -3020,6 +3021,8 @@ pub fn gpu_info_v2_with_pdi(pdi: u64, params: &mut [u8]) -> NvStatus {
+@@ -3009,6 +3010,8 @@ pub fn gpu_info_v2_with_pdi(pdi: u64, params: &mut [u8]) -> NvStatus {
+         let idx = get(params, 4 + 8 * i) & 0x7fff_ffff;
+         let val = match idx {
+             0x11 | 0x31 | 0x37 => 1,
++            // COMPR_BIT_BACKING_COPY_TYPE, measured on physical GV100 and GA104.
++            0x45 => 0,
+             0x23 => pdi as u32,
+             0x24 => (pdi >> 32) as u32,
+             0x22 | 0x27 | 0x2a | 0x2d | 0x3a | 0x3b | 0x3c | 0x3d | 0x3e | 0x44 => 0,
+@@ -3020,6 +3023,8 @@ pub fn gpu_info_v2_with_pdi(pdi: u64, params: &mut [u8]) -> NvStatus {
  }
  
  fn bus_info_lookup(gpu_id: u32, idx: u32) -> Option<u32> {
@@ -494,7 +523,7 @@ index 2781d70..f1f13ce 100644
      let domain = gpu_id >> 16;
      let bus = (gpu_id >> 8) & 0xff;
      let slot = gpu_id & 0xff;
-@@ -3029,7 +3032,9 @@ fn bus_info_lookup(gpu_id: u32, idx: u32) -> Option<u32> {
+@@ -3029,7 +3034,9 @@ fn bus_info_lookup(gpu_id: u32, idx: u32) -> Option<u32> {
          0x3 => 0x0445_4103,  // PCIE_GEN_INFO (Gen3 x16)
          0x6 => 0x057a_3903,  // PCIE_GPU_LINK_CAPS
          0x7 => 0x1103_0100,  // PCIE_GEN2_INFO
@@ -505,7 +534,7 @@ index 2781d70..f1f13ce 100644
          0xf => bus,          // BUS_NUMBER
          0x10 => slot,        // DEVICE_NUMBER
          0x2c => domain,      // DOMAIN_NUMBER
-@@ -3076,6 +3081,37 @@ pub fn bus_info_v1(gpu_id: u32, params: &[u8], nested: &mut [u8]) -> NvStatus {
+@@ -3076,6 +3083,37 @@ pub fn bus_info_v1(gpu_id: u32, params: &[u8], nested: &mut [u8]) -> NvStatus {
      status::OK
  }
  
@@ -543,7 +572,7 @@ index 2781d70..f1f13ce 100644
  /// 0x20801303 `NV2080_CTRL_CMD_FB_GET_INFO_V2` (`_nv057667rm`, 1028 bytes).
  pub fn fb_info_v2(bars: &PciBars, allocated_vram_bytes: u64, params: &mut [u8]) -> NvStatus {
      fb_info_v2_with_usable(bars, 0, allocated_vram_bytes, params)
-@@ -3339,11 +3375,11 @@ pub fn gr_info_for_arch(
+@@ -3339,11 +3377,11 @@ pub fn gr_info_for_arch(
  }
  
  /// 0x20801227 `NV2080_CTRL_CMD_GR_GET_CAPS_V2` (`_nv058160rm` [D], 48 bytes).
@@ -557,7 +586,7 @@ index 2781d70..f1f13ce 100644
      for (i, &b) in GV100_GR_CAPS.iter().enumerate() {
          params[i] = b;
      }
-@@ -3566,6 +3602,8 @@ pub struct Entry {
+@@ -3566,6 +3604,8 @@ pub struct Entry {
      pub va_mode: u32,
      /// A device made without VA flags and sizes: its default address space is the plain one.
      pub va_plain: bool,
@@ -566,7 +595,7 @@ index 2781d70..f1f13ce 100644
  }
  
  /// Address spaces and ThirdPartyP2P objects a node can hold; a full table answers
-@@ -3920,6 +3958,12 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
+@@ -3920,6 +3960,12 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
              watchdog: Requests::default(),
              va_mode: get(params, 48),
              va_plain: flags == 0 && va_size == 0 && va_start == 0 && va_limit == 0,
@@ -579,7 +608,7 @@ index 2781d70..f1f13ce 100644
          })
      }
  
-@@ -3952,6 +3996,7 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
+@@ -3952,6 +3998,7 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
              watchdog: Requests::default(),
              va_mode: 0,
              va_plain: false,
@@ -587,7 +616,7 @@ index 2781d70..f1f13ce 100644
          })
      }
  
-@@ -4111,7 +4156,7 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
+@@ -4111,7 +4158,7 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
              if device.va_mode == 2 {
                  return status::INVALID_STATE;
              }
@@ -596,7 +625,7 @@ index 2781d70..f1f13ce 100644
                  return status::NOT_SUPPORTED;
              }
              VaSpace::DEVICE_DEFAULT
-@@ -4890,6 +4935,7 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
+@@ -4890,6 +4937,7 @@ impl<const N: usize, A: RmAlloc> Bound<'_, N, A> {
              watchdog: Requests::default(),
              va_mode: 0,
              va_plain: false,
@@ -604,7 +633,7 @@ index 2781d70..f1f13ce 100644
          })
      }
  }
-@@ -5609,6 +5655,7 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
+@@ -5609,6 +5657,7 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
                  &gpu.live_ecc_per_fbpa_dbe,
                  params,
              ),
@@ -612,7 +641,7 @@ index 2781d70..f1f13ce 100644
              CMD_FB_INFO_V2 => match &gpu.bars {
                  Some(bars) => {
                      let usable_vram = gpu
-@@ -6056,7 +6103,7 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
+@@ -6056,7 +6105,7 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
              CMD_THERMAL_SYSTEM_EXECUTE_V2 => {
                  crate::rmapi::nvml_ctrl::thermal_system_execute_v2(gpu.temp_celsius, params)
              }
@@ -621,7 +650,7 @@ index 2781d70..f1f13ce 100644
                  Some(fs) => gr_info_for_arch(gpu.arch(), fs, params, self.nested),
                  None => status::NOT_SUPPORTED,
              },
-@@ -6079,7 +6126,36 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
+@@ -6079,7 +6128,36 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
              CMD_GPU_NAME_STRING => gpu_name_string(gpu, params),
              CMD_GPU_SHORT_NAME_STRING => gpu_short_name_string(gpu.boot0, params),
              // 0x801307 `_nv022176rm` [A] -> `_nv043913rm` [D]: GV100 FB caps bytes.
@@ -660,7 +689,7 @@ index 2781d70..f1f13ce 100644
                  params[1] = 0x01;
                  params[2] = if gpu.props.is_virtual { 0x02 } else { 0x12 };
 diff --git a/src/nvidia/src/rmapi/gpu_tests.rs b/src/nvidia/src/rmapi/gpu_tests.rs
-index b3a636d..c007023 100644
+index b3a636d..0e2aaed 100644
 --- a/src/nvidia/src/rmapi/gpu_tests.rs
 +++ b/src/nvidia/src/rmapi/gpu_tests.rs
 @@ -3299,6 +3299,7 @@ fn wave9_r620_resized_controls_and_multigen_gsp_ucode_names() {
@@ -679,7 +708,7 @@ index b3a636d..c007023 100644
          })
          .unwrap();
      let mut ctrl_gv = [0u8; 32];
-@@ -3330,3 +3332,18 @@ fn wave9_r620_resized_controls_and_multigen_gsp_ucode_names() {
+@@ -3330,3 +3332,28 @@ fn wave9_r620_resized_controls_and_multigen_gsp_ucode_names() {
          Some(gb203_id)
      );
  }
@@ -697,6 +726,16 @@ index b3a636d..c007023 100644
 +        assert_eq!(item[..4], index.to_le_bytes());
 +        assert_eq!(item[4..], value.to_le_bytes());
 +    }
++}
++
++#[test]
++fn vulkan_gpu_info_compression_backing_copy_type() {
++    let mut params = [0xff; 564];
++    params[..4].copy_from_slice(&1u32.to_le_bytes());
++    params[4..8].copy_from_slice(&0x45u32.to_le_bytes());
++    assert_eq!(gpu_info_v2(&mut params), status::OK);
++    assert_eq!(&params[8..12], &[0; 4]);
++    assert_eq!(params[12], 0xff);
 +}
 diff --git a/src/nvidia/src/rmapi/node.rs b/src/nvidia/src/rmapi/node.rs
 index 2f25a5f..30fa16b 100644
