@@ -97,6 +97,7 @@ run_diagnostics() {
         if grep -qw nvdriver_graphics=1 /proc/cmdline; then
             sha256sum /usr/local/lib/nvdriver-lts-graphics/nvidia_rs.ko
             journalctl -b -u nvdriver-graphics.service --no-pager -n 80 || true
+            journalctl -k -b --no-pager -o cat --grep='NVKMS callback-ex|nvidia_rs_modeset_bridge: op\(.*status=0x[1-9a-f]' || true
         else
             sha256sum /usr/local/lib/nvdriver-lts/nvidia_rs.ko
         fi

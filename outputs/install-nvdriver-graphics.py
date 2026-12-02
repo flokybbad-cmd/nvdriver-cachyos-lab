@@ -30,7 +30,7 @@ StandardOutput=journal+console
 StandardError=journal+console
 """
 files = {
-    'nvidia_rs.ko': (here/'nvidia_rs-lts-engines.ko', 'be67dc9f243e8f6671dd37d51a61d5873092ae761e256eb597c77150ef1082ba'),
+    'nvidia_rs.ko': (here/'nvidia_rs-lts-grinfo.ko', 'cf3177e2e0bb9abf542a7f4a25cbc7de6ae2c7ef54b58501b7ea33bb0eade87d'),
     'nvidia_rs_modeset_bridge.ko': (here/'nvidia_rs_modeset_bridge-lts.ko', '3dd6ea9ab375353e8c4a83a5e8dd07ae80b7882d3eb81666268890e640933b74'),
     'nvidia_rs_uvm_bridge.ko': (work/'nvdriver/kernel-open/uvm_bridge/nvidia_rs_uvm_bridge.ko', '8c7e0a658a372d485f04b6e53a5fef27762aad579d2822e891b3ce554791ebc6'),
     'kms-probe': (work/'nvdriver-offscreen/kms-probe','cb3578dccb479665d1a1651a07fdeb2bea7dcb05c8c86e20675cd9bf770ebf89'),
